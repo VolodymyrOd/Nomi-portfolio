@@ -1,0 +1,553 @@
+<!-- Note: Please avoid using backslashes (\) before apostrophes/single quotes. -->
+<resources>
+    <!-- Splash -->
+    <string name="splash_tagline">Aprende palabras que perduran.</string>
+    <string name="splash_footer">repetición espaciada · v%1$s</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Configura tu perfil</string>
+    <string name="onboarding_subtitle">Puedes cambiarlo todo más tarde en Perfil.</string>
+    <string name="onboarding_step_appearance">APARIENCIA</string>
+    <string name="onboarding_step_learning">ESTOY APRENDIENDO</string>
+    <string name="onboarding_step_native">HABLO</string>
+    <string name="onboarding_step_level">MI NIVEL</string>
+    <string name="onboarding_theme_light">Claro</string>
+    <string name="onboarding_theme_dark">Oscuro</string>
+    <string name="onboarding_theme_system">Sistema</string>
+    <string name="onboarding_search_learning_placeholder">🔍  Buscar idiomas...</string>
+    <string name="onboarding_search_native_placeholder">🔍  Buscar tu idioma...</string>
+    <string name="onboarding_level_hint">¿No estás seguro? Elige un nivel aproximado; puedes cambiarlo cuando quieras.</string>
+    <string name="hint_languages_must_differ">Tu idioma nativo y el que estás aprendiendo deben ser diferentes.</string>
+    <string name="onboarding_select_languages_cta">Completa toda la información para continuar</string>
+    <string name="onboarding_step_interests">MIS INTERESES</string>
+    <string name="onboarding_interests_hint">Elige los temas que te encantan; los usaremos para generar tus próximos mazos.</string>
+    <string name="interest_travel">Viajes</string>
+    <string name="interest_food">Comida y cocina</string>
+    <string name="interest_sports">Deportes</string>
+    <string name="interest_music">Música</string>
+    <string name="interest_movies">Cine y TV</string>
+    <string name="interest_technology">Tecnología</string>
+    <string name="interest_business">Negocios y trabajo</string>
+    <string name="interest_health">Salud y fitness</string>
+    <string name="interest_nature">Naturaleza y animales</string>
+    <string name="interest_art">Arte y cultura</string>
+
+    <!-- Language proficiency levels (CEFR) -->
+    <string name="level_a1">Principiante</string>
+    <string name="level_a2">Elemental</string>
+    <string name="level_b1">Intermedio</string>
+    <string name="level_b2">Superior</string>
+    <string name="level_c1">Avanzado</string>
+    <string name="level_c2">Maestría</string>
+
+    <!-- Sign in -->
+    <string name="welcome_title">Bienvenido de nuevo</string>
+    <string name="signin_subtitle">Inicia sesión para sincronizar tus mazos y tu racha.</string>
+    <string name="field_email_label">Correo electrónico</string>
+    <string name="field_email_placeholder">app@nomi.com</string>
+    <string name="field_password_label">Contraseña</string>
+    <string name="signin_forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="signin_button_loading">Iniciando sesión…</string>
+    <string name="button_create_account">Crear cuenta</string>
+    <string name="button_sign_in">Iniciar sesión</string>
+    <string name="common_or">O</string>
+    <string name="signin_continue_with_apple">Continuar con Apple</string>
+    <string name="signin_continue_with_google">Continuar con Google</string>
+    <string name="signin_footer_have_account">¿Ya tienes una cuenta? </string>
+    <string name="signin_footer_new_here">¿Eres nuevo? </string>
+    <string name="signin_skip_guest">Omitir — continuar como invitado</string>
+
+    <string name="button_continue">Continuar</string>
+    <string name="button_save">Guardar</string>
+    <string name="button_cancel">Cancelar</string>
+    <string name="button_study">Estudiar</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_statistics">Estadísticas</string>
+    <string name="nav_profile">Perfil</string>
+
+    <!-- Home -->
+    <string name="home_title">¿Listo para repasar?</string>
+    <string name="home_your_decks">Tus mazos</string>
+    <string name="home_new_deck">Nuevo mazo</string>
+    <string name="home_hero_greeting">Qué bueno verte 👋</string>
+    <string name="home_cards_waiting">tarjetas en espera</string>
+    <string name="home_all_caught_up">¡Todo al día! 🎉</string>
+    <string name="home_start_studying">Empezar a estudiar</string>
+    <string name="home_today">Hoy</string>
+    <string name="home_add_cards">Añadir tarjetas</string>
+    <string name="home_empty_title">Aún no hay mazos</string>
+    <string name="home_empty_message">Crea tu primer mazo y Nomi lo convertirá en tarjetas para estudiar cada día.</string>
+    <string name="home_empty_cta">Crear tu primer mazo</string>
+    <string name="home_archived_decks">Archivados</string>
+    <string name="home_archive_dialog_title">¿Archivar mazo?</string>
+    <string name="home_archive_dialog_message">«%1$s» se moverá a tus mazos archivados. Puedes restaurarlo cuando quieras.</string>
+    <string name="home_archive_dialog_confirm">Archivar</string>
+    <string name="home_archive_dialog_cancel">Cancelar</string>
+    <string name="study_deck_archived_toast">«%1$s» archivado 🎉</string>
+    <string name="home_greeting_format">%1$s por la %2$s</string>
+
+    <!-- Days of week -->
+    <string name="day_monday">lunes</string>
+    <string name="day_tuesday">martes</string>
+    <string name="day_wednesday">miércoles</string>
+    <string name="day_thursday">jueves</string>
+    <string name="day_friday">viernes</string>
+    <string name="day_saturday">sábado</string>
+    <string name="day_sunday">domingo</string>
+
+    <!-- Parts of day -->
+    <string name="part_morning">mañana</string>
+    <string name="part_afternoon">tarde</string>
+    <string name="part_evening">tarde-noche</string>
+    <string name="part_night">noche</string>
+
+    <plurals name="home_cards_count">
+        <item quantity="one">%1$d palabra</item>
+        <item quantity="other">%1$d palabras</item>
+    </plurals>
+
+    <string name="deck_completed_badge">Hecho ✓</string>
+    <string name="home_streak_label">racha de días</string>
+    <string name="home_today_label">hoy</string>
+    <string name="deck_summary_format">%1$s · %2$d%</string>
+
+    <!-- Deck source types -->
+    <string name="deck_source_level_preset">Nivel predefinido</string>
+    <string name="deck_source_photo_import">Importado de foto</string>
+    <string name="deck_source_text_import">Importado de texto</string>
+    <string name="deck_source_ai_generated">Generado por IA</string>
+    <string name="deck_source_manual">Manual</string>
+    <string name="deck_source_youtube">YouTube</string>
+    <string name="deck_source_file_import">Importado de archivo</string>
+    <string name="deck_source_url_import">Página web</string>
+    <string name="deck_source_pdf_import">PDF</string>
+
+    <!-- Create deck -->
+    <string name="create_deck_title">Crear mazo</string>
+    <string name="field_deck_name_label">Nombre del mazo</string>
+    <string name="field_deck_name_placeholder">p. ej. Conversaciones de restaurante</string>
+    <string name="create_deck_section_languages">IDIOMAS</string>
+    <string name="create_deck_section_difficulty">NIVEL DE DIFICULTAD</string>
+    <string name="create_deck_level_override_hint">del perfil · anula aquí</string>
+    <string name="create_deck_section_word_count">NÚMERO DE PALABRAS</string>
+    <string name="create_deck_generating_ai">Generando tu mazo…</string>
+    <string name="create_deck_section_file">ARCHIVO</string>
+    <string name="field_youtube_url_label">URL de YouTube</string>
+    <string name="field_youtube_url_placeholder">https://youtube.com/watch?v=...</string>
+    <string name="create_deck_section_photo">FOTO</string>
+    <string name="create_deck_scanning_photo">Escaneando la foto en busca de palabras…</string>
+    <string name="create_deck_section_text">TEXTO</string>
+    <string name="create_deck_text_placeholder">Pega o escribe tu texto aquí…</string>
+    <string name="create_deck_processing_text">Extrayendo palabras del texto…</string>
+    <string name="create_deck_skip_learned_deleted">Omitir palabras aprendidas y eliminadas</string>
+    <string name="create_deck_name_hint">Ponle un nombre a tu mazo para continuar</string>
+    <string name="button_generating">Generando…</string>
+    <string name="button_scanning">Escaneando…</string>
+    <string name="create_deck_button_generate">✨ Generar mazo</string>
+    <string name="create_deck_button_upload">Subir y crear</string>
+    <string name="create_deck_button_scan">Escanear y crear</string>
+    <string name="create_deck_button_text_create">✨ Crear mazo</string>
+    <string name="button_import">Importar</string>
+    <string name="dialog_title_learning_language">Estoy aprendiendo</string>
+    <string name="dialog_title_native_language">Hablo</string>
+    <string name="button_change">Cambiar</string>
+    <string name="create_deck_file_tap_browse">Toca para explorar</string>
+    <string name="create_deck_file_types_hint">PDF, DOCX o TXT · hasta 20 MB</string>
+    <string name="create_deck_button_take_photo">📷 Tomar foto</string>
+    <string name="create_deck_button_gallery">🖼️ Galería</string>
+    <string name="create_deck_error_fallback">No se pudo generar el mazo. Inténtalo de nuevo.</string>
+
+    <!-- Importar desde URL / YouTube / PDF -->
+    <string name="field_url_label">URL de la página</string>
+    <string name="field_url_placeholder">https://example.com/articulo</string>
+    <string name="create_deck_section_pdf">PDF</string>
+    <string name="create_deck_pdf_tap_browse">Toca para elegir un PDF</string>
+    <string name="create_deck_pdf_types_hint">PDF · hasta 20MB</string>
+    <string name="create_deck_youtube_captions_hint">Las palabras salen de los subtítulos del vídeo, así que debe tenerlos.</string>
+    <string name="create_deck_reading_url">Leyendo la página…</string>
+    <string name="create_deck_reading_youtube">Obteniendo la transcripción…</string>
+    <string name="create_deck_reading_pdf">Leyendo el PDF…</string>
+    <string name="create_deck_name_optional_hint">Deja el nombre vacío para usar el título de la fuente</string>
+    <string name="create_deck_untitled_import">Mazo importado</string>
+    <string name="button_importing">Importando…</string>
+    <string name="import_error_invalid_url">Ese enlace no parece correcto. Revísalo e inténtalo de nuevo.</string>
+    <string name="import_error_invalid_youtube_url">Ese no es un enlace de vídeo de YouTube.</string>
+    <string name="import_error_network">No se pudo conectar con el sitio. Comprueba tu conexión e inténtalo de nuevo.</string>
+    <string name="import_error_bad_response">El sitio no nos dejó leer esa página. Prueba con otro enlace.</string>
+    <string name="import_error_no_text">No había suficiente texto en esa página para crear un mazo.</string>
+    <string name="import_error_no_transcript">Este vídeo no tiene subtítulos que podamos leer. Prueba con uno que los tenga.</string>
+    <string name="import_error_pdf_unreadable">No se pudo leer ningún texto de ese PDF.</string>
+    <string name="field_language_search_placeholder">Buscar idioma...</string>
+    <string name="empty_no_languages_found">No se encontraron idiomas</string>
+
+    <!-- Deck creation method list -->
+    <string name="deck_creation_list_title">Nuevo mazo desde</string>
+    <string name="create_method_photo">Foto</string>
+    <string name="create_method_text">Texto</string>
+    <string name="create_method_file">Archivo</string>
+    <string name="create_method_ai">IA</string>
+    <string name="create_method_url">Página web</string>
+    <!-- Forma corta para los chips estrechos de «añadir tarjetas» en la pantalla del mazo -->
+    <string name="create_method_url_short">Web</string>
+    <string name="create_method_youtube">YouTube</string>
+    <string name="create_method_pdf">PDF</string>
+
+    <!-- Deck detail -->
+    <string name="deck_detail_fallback_title">Mazo</string>
+    <string name="deck_detail_level_tag">%1$s · %2$s</string>
+    <string name="deck_detail_updated_format">%1$s · actualizado %2$s</string>
+    <string name="deck_detail_updated_recently">recientemente</string>
+    <string name="deck_detail_archived_banner">Este mazo está archivado · solo lectura</string>
+    <string name="deck_detail_section_add_cards">AÑADIR TARJETAS</string>
+    <string name="generate_cards_title">Añadir tarjetas</string>
+    <string name="generate_cards_button_generate">✨ Generar tarjetas</string>
+    <string name="generate_cards_button_scan">Escanear y añadir</string>
+    <string name="generate_cards_button_text">✨ Añadir tarjetas</string>
+
+    <!-- Import result popup -->
+    <string name="import_result_title">Tarjetas añadidas</string>
+    <string name="import_result_none_title">Sin palabras nuevas</string>
+    <plurals name="import_result_added">
+        <item quantity="one">%1$d palabra nueva añadida</item>
+        <item quantity="other">%1$d palabras nuevas añadidas</item>
+    </plurals>
+    <plurals name="import_result_skipped">
+        <item quantity="one">%1$d palabra omitida: ya la tienes</item>
+        <item quantity="other">%1$d palabras omitidas: ya las tienes</item>
+    </plurals>
+    <string name="button_got_it">Entendido</string>
+    <string name="deck_detail_words_count_format">PALABRAS · %1$d</string>
+    <string name="deck_detail_empty_cards">Aún no hay tarjetas. Añade la primera arriba.</string>
+    <string name="button_sort">Ordenar ▾</string>
+    <string name="deck_detail_mastery_label">Dominio</string>
+    <string name="deck_detail_legend_learned_format">%1$d aprendidas</string>
+    <string name="deck_detail_legend_learning_format">%1$d aprendiendo</string>
+    <string name="deck_detail_legend_new_format">%1$d nuevas</string>
+    <string name="button_edit_card">Editar tarjeta</string>
+    <string name="deck_detail_study_count_format">Estudiar %1$d</string>
+    <string name="button_delete">Eliminar</string>
+    <string name="button_reset">Restablecer</string>
+    <plurals name="deck_detail_removed_count">
+        <item quantity="one">%1$d palabra quitada</item>
+        <item quantity="other">%1$d palabras quitadas</item>
+    </plurals>
+    <string name="deck_detail_delete_dialog_title">¿Eliminar palabras?</string>
+    <plurals name="deck_detail_delete_dialog_message">
+        <item quantity="one">¿Eliminar %1$d palabra de este mazo?</item>
+        <item quantity="other">¿Eliminar %1$d palabras de este mazo?</item>
+    </plurals>
+
+    <!-- Card status -->
+    <string name="card_status_new">Nueva</string>
+    <string name="card_status_learning">Aprendiendo</string>
+    <string name="card_status_learned">Aprendida</string>
+
+    <!-- Sort order -->
+    <string name="deck_detail_sort_title">Ordenar palabras</string>
+    <string name="deck_detail_status_dialog_title">Estado de la palabra</string>
+    <string name="card_sort_default">Añadidas recientemente</string>
+    <string name="card_sort_alphabetical">Alfabético (A → Z)</string>
+    <string name="card_sort_alphabetical_desc">Alfabético (Z → A)</string>
+    <string name="card_sort_status">Por estado</string>
+
+    <!-- Add card -->
+    <string name="addcard_title">Añadir tarjeta</string>
+    <string name="addcard_option_new_card">Nueva</string>
+    <string name="addcard_ai_fill_hint">Escribe una palabra y toca ✨: la IA rellena el resto</string>
+    <string name="addcard_ai_error_empty">La IA no devolvió nada para esta palabra. Inténtalo de nuevo.</string>
+    <string name="field_word_label">Palabra</string>
+    <string name="field_word_placeholder">p. ej. gaviota</string>
+    <string name="field_transcription_label">Transcripción</string>
+    <string name="field_transcription_placeholder">p. ej. /ˈsiːɡʌl/</string>
+    <string name="field_translation_label">Traducción</string>
+    <string name="field_description_label">Descripción</string>
+    <string name="field_example_label">Frase de ejemplo</string>
+    <string name="field_example_placeholder">p. ej. Una gaviota voló sobre el puerto.</string>
+    <string name="addcard_section_picture">IMAGEN</string>
+    <string name="button_camera">Cámara</string>
+    <string name="button_gallery">Galería</string>
+    <string name="addcard_validation_word">● palabra</string>
+    <string name="addcard_validation_extra">● traducción / descripción</string>
+    <string name="addcard_hint_enter_word">Introduce primero la palabra</string>
+    <string name="addcard_hint_add_extra">Añade una traducción, descripción o imagen</string>
+
+    <!-- Edit card -->
+    <string name="editcard_title">Editar tarjeta</string>
+    <string name="editcard_field_word_label">PALABRA</string>
+    <string name="field_word_placeholder_enter">Introduce la palabra</string>
+    <string name="editcard_field_translation_label">TRADUCCIÓN</string>
+    <string name="field_translation_placeholder_enter">Introduce la traducción</string>
+    <string name="editcard_field_description_label">DESCRIPCIÓN</string>
+    <string name="editcard_description_example_placeholder">Una torre con una luz brillante que guía a los barcos por la noche.</string>
+    <string name="editcard_field_example_label">FRASE DE EJEMPLO</string>
+    <string name="editcard_photo_placeholder_label">foto</string>
+    <string name="editcard_field_notes_label">NOTAS</string>
+    <string name="editcard_notes_placeholder">Visto en el vídeo de viaje a Lisboa.</string>
+    <string name="button_save_changes">Guardar cambios</string>
+
+    <!-- Edit deck -->
+    <string name="editdeck_title">Editar mazo</string>
+    <string name="field_deck_name_placeholder_enter">Introduce el nombre del mazo</string>
+    <string name="editdeck_meta_created_by">CREADO POR</string>
+    <string name="editdeck_meta_created">CREADO</string>
+    <string name="editdeck_created_recently">Recientemente</string>
+    <string name="editdeck_add_card_section">AÑADIR NUEVA TARJETA DESDE</string>
+    <string name="editdeck_delete_button">🗑️ Eliminar mazo</string>
+    <string name="editdeck_delete_dialog_title">¿Eliminar mazo?</string>
+    <string name="editdeck_delete_dialog_message">Esto eliminará permanentemente este mazo y todas sus palabras. No se puede deshacer.</string>
+    <string name="editdeck_reset_button">Restablecer progreso</string>
+    <string name="editdeck_reset_dialog_title">¿Restablecer el progreso?</string>
+    <string name="editdeck_reset_dialog_message">Todas las palabras de este mazo vuelven a ser nuevas y lo empiezas de cero. Tus estadísticas y tu racha se conservan.</string>
+
+    <!-- Study / flashcards -->
+    <plurals name="study_cards_left">
+        <item quantity="one">Queda %1$d tarjeta por aprender</item>
+        <item quantity="other">Quedan %1$d tarjetas por aprender</item>
+    </plurals>
+    <string name="study_hint_rate">Desliza la tarjeta o pulsa un botón para calificar</string>
+    <string name="study_hint_tap_more">Toca para ver más</string>
+    <string name="study_hint_tap_reveal">Toca la tarjeta o la sección oculta para revelar</string>
+    <string name="study_stub_tap_to_reveal">Toca para revelar</string>
+    <string name="study_speak_word">Escuchar la pronunciación</string>
+    <string name="button_rating_again">Otra vez</string>
+    <string name="button_rating_good">Bien</string>
+    <string name="button_rating_easy">Fácil</string>
+    <string name="study_card_progress_format">%1$d de %2$d hoy</string>
+    <string name="study_goal_reached_title">¡Meta diaria alcanzada!</string>
+    <plurals name="study_goal_reached_count">
+        <item quantity="one">%1$d tarjeta estudiada hoy</item>
+        <item quantity="other">%1$d tarjetas estudiadas hoy</item>
+    </plurals>
+    <string name="study_goal_reached_keep_going">Sigue para una ronda extra 🚀</string>
+    <string name="study_completion_title">¡Bien hecho!</string>
+    <plurals name="study_completion_reviewed_count">
+        <item quantity="one">Repasaste %1$d tarjeta</item>
+        <item quantity="other">Repasaste %1$d tarjetas</item>
+    </plurals>
+    <plurals name="study_completion_awaiting_new_day">
+        <item quantity="one">%1$d palabra necesita otro "Fácil" en otro día para contar como aprendida</item>
+        <item quantity="other">%1$d palabras necesitan otro "Fácil" en otro día para contar como aprendidas</item>
+    </plurals>
+    <string name="button_done">Listo</string>
+    <string name="study_remaining_title">¡Ya casi!</string>
+    <plurals name="study_remaining_message">
+        <item quantity="one">%1$d palabra aún necesita otro repaso. ¿Continuar con las palabras restantes?</item>
+        <item quantity="other">%1$d palabras aún necesitan otro repaso. ¿Continuar con las palabras restantes?</item>
+    </plurals>
+    <string name="study_remaining_continue">Seguir aprendiendo</string>
+    <string name="study_stage_cards_done_title">¡Etapa de tarjetas completada!</string>
+    <string name="study_stage_cards_done_message">¡Muy bien! Ahora escribe cada palabra para terminar de aprenderla.</string>
+    <string name="study_stage_cards_done_continue">Empezar a escribir</string>
+    <string name="swipe_hint_again_format">←  %1$s</string>
+    <string name="swipe_hint_easy_format">%1$s  →</string>
+    <string name="swipe_hint_good_format">↑  %1$s</string>
+
+    <!-- Statistics -->
+    <string name="statistics_title">Estadísticas</string>
+    <string name="stats_words_learned_label">palabras aprendidas</string>
+    <string name="stats_today_progress_title">Progreso de hoy</string>
+    <plurals name="stats_cards_reviewed">
+        <item quantity="one">%1$d tarjeta repasada</item>
+        <item quantity="other">%1$d tarjetas repasadas</item>
+    </plurals>
+    <string name="stats_goal_format">Meta: %1$d</string>
+    <string name="stats_deck_mastery_title">Dominio de mazos</string>
+    <string name="stats_show_more">Mostrar más</string>
+    <string name="stats_show_less">Mostrar menos</string>
+    <string name="period_week">Semana</string>
+    <string name="period_month">Mes</string>
+    <string name="period_3months">3 meses</string>
+    <string name="period_year">Año</string>
+    <string name="stats_cards_reviewed_title">Tarjetas repasadas</string>
+    <string name="stats_retention_format">%1$d% retención</string>
+    <string name="stats_month_year_format">%1$s %2$d</string>
+    <string name="stats_streak_freezes_format">❄️ %1$d congelaciones</string>
+    <plurals name="stats_active_days">
+        <item quantity="one">%1$d día activo</item>
+        <item quantity="other">%1$d días activos</item>
+    </plurals>
+
+    <!-- Single-letter weekday abbreviations (lunes..domingo) -->
+    <string name="day_letter_monday">L</string>
+    <string name="day_letter_tuesday">M</string>
+    <string name="day_letter_wednesday">X</string>
+    <string name="day_letter_thursday">J</string>
+    <string name="day_letter_friday">V</string>
+    <string name="day_letter_saturday">S</string>
+    <string name="day_letter_sunday">D</string>
+
+    <!-- Single-letter month abbreviations (enero..diciembre) -->
+    <string name="month_letter_january">E</string>
+    <string name="month_letter_february">F</string>
+    <string name="month_letter_march">M</string>
+    <string name="month_letter_april">A</string>
+    <string name="month_letter_may">M</string>
+    <string name="month_letter_june">J</string>
+    <string name="month_letter_july">J</string>
+    <string name="month_letter_august">A</string>
+    <string name="month_letter_september">S</string>
+    <string name="month_letter_october">O</string>
+    <string name="month_letter_november">N</string>
+    <string name="month_letter_december">D</string>
+
+    <!-- Full month names -->
+    <string name="month_full_january">Enero</string>
+    <string name="month_full_february">Febrero</string>
+    <string name="month_full_march">Marzo</string>
+    <string name="month_full_april">Abril</string>
+    <string name="month_full_may">Mayo</string>
+    <string name="month_full_june">Junio</string>
+    <string name="month_full_july">Julio</string>
+    <string name="month_full_august">Agosto</string>
+    <string name="month_full_september">Septiembre</string>
+    <string name="month_full_october">Octubre</string>
+    <string name="month_full_november">Noviembre</string>
+    <string name="month_full_december">Diciembre</string>
+
+    <!-- Sign-in methods -->
+    <string name="sign_in_method_email">Correo electrónico</string>
+    <string name="sign_in_method_apple">Apple</string>
+    <string name="sign_in_method_google">Google</string>
+    <string name="sign_in_method_guest">Invitado</string>
+
+    <!-- Card front display setting -->
+
+    <!-- Profile -->
+    <string name="profile_title">Perfil</string>
+    <string name="profile_signed_in_format">Sesión iniciada con %1$s</string>
+    <string name="profile_guest_prompt">Inicia sesión para guardar tu progreso</string>
+    <string name="profile_my_level_label">Mi nivel</string>
+    <string name="profile_level_value_format">%1$s · %2$s</string>
+    <string name="menu_settings">Configuración</string>
+    <string name="menu_usage_guide">Guía de uso</string>
+    <string name="menu_get_help">Obtener ayuda</string>
+    <string name="menu_privacy">Privacidad</string>
+    <string name="menu_about">Acerca de</string>
+    <string name="menu_export_data">Exportar datos</string>
+    <string name="menu_sign_out">Cerrar sesión</string>
+    <string name="sign_out_dialog_title">¿Cerrar sesión?</string>
+    <string name="sign_out_dialog_message">Deberás iniciar sesión de nuevo para acceder a tu cuenta.</string>
+
+    <!-- Delete account -->
+    <string name="menu_delete_account">Eliminar cuenta</string>
+    <string name="delete_account_title">Eliminar cuenta</string>
+    <string name="delete_account_warning_title">Esto no se puede deshacer</string>
+    <string name="delete_account_warning_body">Eliminar tu cuenta borra de forma permanente:</string>
+    <string name="delete_account_bullet_account">Tu cuenta de Nomi y tus datos de acceso</string>
+    <string name="delete_account_bullet_content">Todos tus mazos, palabras y tu progreso</string>
+    <string name="delete_account_bullet_stats">Tu racha, tus estadísticas y tus recordatorios</string>
+    <string name="delete_account_reauth_password">Introduce tu contraseña para confirmar que eres tú.</string>
+    <string name="delete_account_reauth_provider">Te pediremos que inicies sesión de nuevo para confirmar que eres tú.</string>
+    <string name="delete_account_guest_note">Estás usando Nomi como invitado. Esto elimina la cuenta de invitado y todo lo guardado en este dispositivo.</string>
+    <string name="delete_account_button">Eliminar mi cuenta</string>
+    <string name="delete_account_button_loading">Eliminando…</string>
+    <string name="delete_account_dialog_title">¿Eliminar cuenta?</string>
+    <string name="delete_account_dialog_message">Tu cuenta y todos tus datos de aprendizaje se eliminarán de forma permanente. Esto no se puede deshacer.</string>
+    <string name="delete_account_error_password_required">Introduce tu contraseña para continuar.</string>
+    <string name="delete_account_error_wrong_password">Esa contraseña no es correcta. Inténtalo de nuevo.</string>
+    <string name="delete_account_error_wrong_account">Esa es otra cuenta. Inicia sesión con la cuenta que quieres eliminar.</string>
+
+    <!-- Settings -->
+    <string name="settings_section_general">GENERAL</string>
+    <string name="settings_language_label">Idioma</string>
+    <string name="settings_app_language_label">Idioma de la aplicación</string>
+    <string name="settings_learning_mode_label">Modo de aprendizaje</string>
+    <string name="learning_mode_simple">Fácil</string>
+    <string name="learning_mode_hard">Reto</string>
+    <string name="learning_mode_simple_hint">Aprende cada palabra con tarjetas en ambas direcciones</string>
+    <string name="learning_mode_hard_hint">Tarjetas en ambas direcciones y luego escribe cada palabra</string>
+    <string name="settings_daily_target_label">Meta diaria</string>
+    <string name="settings_cards_per_day_label">Tarjetas por día</string>
+    <string name="settings_theme_label">Tema</string>
+    <string name="settings_section_notifications">NOTIFICACIONES</string>
+    <string name="settings_reminders_enabled_label">Recordatorios</string>
+    <string name="settings_auto_reminders_label">Recordatorios automáticos</string>
+    <string name="settings_reminder_time_label">Hora del recordatorio</string>
+    <string name="settings_notifications_disabled_hint">Las notificaciones están desactivadas en los ajustes del sistema</string>
+    <string name="settings_section_data">DATOS</string>
+    <string name="settings_reset_progress_label">Restablecer todo el progreso</string>
+    <string name="settings_reset_progress_hint">Las estadísticas y la racha se conservan</string>
+    <string name="settings_reset_progress_dialog_title">¿Restablecer todo el progreso?</string>
+    <string name="settings_reset_progress_dialog_message">Todas las palabras de todos los mazos vuelven a ser nuevas y empiezas de cero. Tus estadísticas y tu racha se conservan.</string>
+    <string name="settings_reset_progress_done">Progreso restablecido</string>
+
+    <!-- Reminder notifications -->
+    <string name="notification_reminder_title">Hora de practicar</string>
+    <string name="notification_reminder_body">Aún no has alcanzado tu meta de hoy — bastan unos minutos.</string>
+    <string name="notification_streak_risk_title">🔥 Tu racha de %1$d días está en riesgo</string>
+    <string name="notification_streak_risk_body">Repasa unas tarjetas hoy — con 5 minutos basta.</string>
+    <plurals name="notification_streak_risk_body_due">
+        <item quantity="one">%1$d tarjeta te espera — 5 minutos y salvas tu racha.</item>
+        <item quantity="other">%1$d tarjetas te esperan — 5 minutos y salvas tu racha.</item>
+    </plurals>
+    <plurals name="notification_due_cards_body">
+        <item quantity="one">Te queda %1$d tarjeta para tu meta de hoy — te llevará un minuto.</item>
+        <item quantity="other">Te quedan %1$d tarjetas para tu meta de hoy — unos 5 minutos.</item>
+    </plurals>
+
+    <!-- User guide -->
+    <string name="userguide_title">Usando la app</string>
+    <string name="userguide_subtitle">Cuatro pasos, unos minutos al día: eso es todo el ciclo.</string>
+    <string name="userguide_step1_title">Crea un mazo</string>
+    <string name="userguide_step1_desc">Empieza vacío, desde una foto, un enlace de YouTube, o deja que la IA cree uno a partir de un tema.</string>
+    <string name="userguide_step2_title">Añade tarjetas</string>
+    <string name="userguide_step2_desc">Cada tarjeta tiene una palabra, traducción, una descripción opcional, imagen y notas.</string>
+    <string name="userguide_step3_title">Estudia a diario</string>
+    <string name="userguide_step3_desc">Toca una tarjeta para voltearla, o desliza: arriba para Bien, derecha para Fácil, izquierda para Otra vez.</string>
+    <string name="userguide_step4_title">Califica con honestidad</string>
+    <string name="userguide_step4_desc">Tu calificación determina cuándo vuelve la tarjeta. Las palabras difíciles regresan antes.</string>
+    <string name="userguide_tip">Unos minutos cada día superan horas de estudio intensivo: la racha te mantiene honesto.</string>
+    <string name="error_network">Sin conexión a internet</string>
+    <string name="error_generic">Algo salió mal. Inténtalo de nuevo.</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacidad</string>
+    <string name="privacy_subtitle">Cómo Nomi maneja tus datos — en lenguaje claro.</string>
+    <string name="privacy_section1_title">Qué recopilamos</string>
+    <string name="privacy_section1_desc">El correo de tu cuenta, los mazos y tarjetas que creas, y tu progreso de estudio. También registramos estadísticas de uso anónimas —qué pantallas y funciones abres— para saber qué mejorar. Nada más: sin historial de navegación, sin contactos y nunca el contenido de tus tarjetas.</string>
+    <string name="privacy_section2_title">Cómo lo usamos</string>
+    <string name="privacy_section2_desc">Solo para sincronizar tus tarjetas entre dispositivos, programar tus repasos y entender qué funciones vale la pena seguir desarrollando. Nunca vendemos tus datos ni los compartimos para publicidad.</string>
+    <string name="privacy_section3_title">Contenido generado por IA</string>
+    <string name="privacy_section3_desc">Cuando generas un mazo con IA, el tema que introduces se envía a nuestro proveedor de IA para crear las tarjetas. No está vinculado a tu identidad.</string>
+    <string name="privacy_section4_title">Tu control</string>
+    <string name="privacy_section4_desc">Cierra sesión para mantener todo en este dispositivo, o abre Perfil → Eliminar cuenta para borrar tu cuenta y todos los mazos, palabras y estadísticas guardados aquí. La eliminación es inmediata y no se puede deshacer.</string>
+    <string name="privacy_section5_title">Contacto</string>
+    <string name="privacy_section5_desc">¿Preguntas sobre tu privacidad? Escríbenos a it.is.volo@gmail.com.</string>
+    <string name="privacy_footer">Mantenemos la recopilación de datos al mínimo necesario para ayudarte a aprender.</string>
+    <string name="study_stage_cards">Tarjetas</string>
+    <string name="study_stage_typing">Escritura</string>
+    <string name="study_practice_extra">Práctica extra</string>
+    <string name="study_practice_quiz">Quiz</string>
+    <string name="study_practice_cards">Tarjetas</string>
+    <string name="study_practice_typing">Escritura</string>
+    <string name="study_learning_path">Ruta de aprendizaje</string>
+    <string name="study_overall_progress">Progreso general</string>
+    <string name="study_stage_progress_format">%1$d/%2$d</string>
+    <string name="study_practice_button">Práctica</string>
+    <string name="study_practice_subtitle">No afecta al progreso de aprendizaje</string>
+    <plurals name="study_practice_answered">
+        <item quantity="one">%1$d respuesta</item>
+        <item quantity="other">%1$d respuestas</item>
+    </plurals>
+    <string name="study_practice_quiz_hint">Elige la respuesta correcta entre cuatro</string>
+    <string name="study_practice_cards_hint">Repasa las tarjetas a tu ritmo</string>
+    <string name="study_practice_typing_hint">Escribe la palabra a partir de su traducción</string>
+    <string name="quiz_choose_translation">Elige la traducción</string>
+    <string name="quiz_choose_word">Elige la palabra</string>
+    <string name="typing_type_translation">Escribe la traducción</string>
+    <string name="typing_type_word">Escribe la palabra</string>
+    <string name="typing_placeholder">Tu respuesta</string>
+    <string name="button_check">Comprobar</string>
+    <string name="button_skip">Saltar</string>
+    <string name="quiz_correct_label">¡Correcto!</string>
+    <string name="quiz_wrong_format">Respuesta correcta: %1$s</string>
+    <string name="widget_due_today">para hoy</string>
+    <!-- About dialog -->
+    <string name="about_version_label">Versión</string>
+    <string name="about_copy_hint">Toca o mantén pulsado un valor para copiarlo</string>
+    <string name="about_copied">Copiado</string>
+    <string name="about_copyright">© 2026 Zakharov Volodymyr</string>
+
+</resources>

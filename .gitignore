@@ -1,0 +1,28 @@
+*.iml
+.kotlin
+.gradle
+**/build/
+xcuserdata
+!src/**/build/
+local.properties
+.idea
+.DS_Store
+captures
+.externalNativeBuild
+.cxx
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+node_modules/
+.claude/
+app-design/
+androidApp/release/
+
+# Private project configuration: the Firebase project and the signing team. Without them the
+# app builds as the demo build; see README, "Building".
+androidApp/google-services.json
+iosApp/iosApp/GoogleService-Info.plist
+iosApp/Configuration/Local.xcconfig

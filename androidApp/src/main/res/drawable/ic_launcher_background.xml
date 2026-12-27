@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer squircle background matching the exact logo gradient dimensions -->
+    <path android:pathData="M36,0L84,0A36,36 0,0 1,120 36L120,84A36,36 0,0 1,84 120L36,120A36,36 0,0 1,0 84L0,36A36,36 0,0 1,36 0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="60"
+                android:startY="0"
+                android:endX="60"
+                android:endY="120"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF4F8EF7"/>
+                <item android:offset="1.0" android:color="#FF4ECDC4"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,13 @@
+PRODUCT_NAME=Nomi
+PRODUCT_BUNDLE_IDENTIFIER=com.nomi.app.learning
+
+CURRENT_PROJECT_VERSION=6
+MARKETING_VERSION=1.0.5
+
+// Signing team and Google sign-in client ids live in Local.xcconfig, which is not in the
+// repository - copy Local.xcconfig.example to start one. Without it the app still builds and
+// runs on the simulator as the demo build.
+TEAM_ID=
+GOOGLE_CLIENT_ID=
+GOOGLE_REVERSED_CLIENT_ID=
+#include? "Local.xcconfig"

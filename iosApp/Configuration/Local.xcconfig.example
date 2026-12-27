@@ -1,0 +1,8 @@
+// Copy to Local.xcconfig (ignored by git) and fill in for a signed, Firebase-backed build.
+
+// Apple Developer team id: Xcode > Settings > Accounts, or developer.apple.com > Membership.
+TEAM_ID=
+
+// From GoogleService-Info.plist: CLIENT_ID and REVERSED_CLIENT_ID.
+GOOGLE_CLIENT_ID=
+GOOGLE_REVERSED_CLIENT_ID=

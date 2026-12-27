@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Nomi uses the camera to capture photos for creating flashcard decks.</string>
+	<!-- GoogleSignIn reads its client id from this key and nowhere else - it never looks inside
+	     GoogleService-Info.plist. Without it the SDK raises an Obj-C exception the moment the
+	     sign-in sheet is requested, which Kotlin/Native cannot translate, so the app aborts.
+	     Must stay in sync with CLIENT_ID / REVERSED_CLIENT_ID in GoogleService-Info.plist.
+	     Both values come from Configuration/Local.xcconfig, which is not in the repository;
+	     the demo build leaves them empty and never starts a Google sign-in. -->
+	<key>GIDClientID</key>
+	<string>$(GOOGLE_CLIENT_ID)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>$(GOOGLE_REVERSED_CLIENT_ID)</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

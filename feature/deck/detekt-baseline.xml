@@ -1,0 +1,69 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ArgumentListWrapping:EditDeckScreen.kt:( fromLanguage = nativeLanguage, toLanguage = learningLanguage, onFromChange = if (isArchived) null else ({ nativeLanguage = it }), onToChange = if (isArchived) null else ({ learningLanguage = it }))</ID>
+    <ID>ArgumentListWrapping:EditDeckScreen.kt:(Res.string.deck_source_manual)</ID>
+    <ID>ArgumentListWrapping:GenerateCardsViewModel.kt:GenerateCardsViewModel$( content.text, deck.name, deck.learningLanguage, deck.nativeLanguage, level )</ID>
+    <ID>ArgumentListWrapping:GenerateCardsViewModel.kt:GenerateCardsViewModel$( deck.name, deck.learningLanguage, deck.nativeLanguage, level, wordCount )</ID>
+    <ID>ArgumentListWrapping:GenerateCardsViewModel.kt:GenerateCardsViewModel$( sourceText, deck.name, deck.learningLanguage, deck.nativeLanguage, level )</ID>
+    <ID>ArgumentListWrapping:GenerateCardsViewModel.kt:GenerateCardsViewModel$( text, deck.name, deck.learningLanguage, deck.nativeLanguage, level )</ID>
+    <ID>BlankLineBetweenWhenConditions:CreateDeckScreen.kt:when { isProcessing &amp;&amp; (method == DeckCreationMethod.AI || method == DeckCreationMethod.Text) -&gt; stringResource(Res.string.button_generating) isProcessing &amp;&amp; method.takesNameFromSource() -&gt; stringResource(Res.string.button_importing) isProcessing -&gt; stringResource(Res.string.button_scanning) method == DeckCreationMethod.AI -&gt; stringResource(Res.string.create_deck_button_generate) method == DeckCreationMethod.Text -&gt; stringResource(Res.string.create_deck_button_text_create) method == DeckCreationMethod.File -&gt; stringResource(Res.string.create_deck_button_upload) method == DeckCreationMethod.Pdf -&gt; stringResource(Res.string.create_deck_button_upload) method == DeckCreationMethod.Photo -&gt; stringResource(Res.string.create_deck_button_scan) method == DeckCreationMethod.Url -&gt; stringResource(Res.string.button_import) method == DeckCreationMethod.YouTube -&gt; stringResource(Res.string.button_import) else -&gt; stringResource(Res.string.create_deck_title) }</ID>
+    <ID>BlankLineBetweenWhenConditions:GenerateCardsScreen.kt:when { isProcessing &amp;&amp; isPhoto -&gt; stringResource(Res.string.button_scanning) isProcessing &amp;&amp; (isUrl || isYouTube || isPdf) -&gt; stringResource(Res.string.button_importing) isProcessing -&gt; stringResource(Res.string.button_generating) isPhoto -&gt; stringResource(Res.string.generate_cards_button_scan) isText -&gt; stringResource(Res.string.generate_cards_button_text) isUrl || isYouTube -&gt; stringResource(Res.string.button_import) isPdf -&gt; stringResource(Res.string.create_deck_button_upload) else -&gt; stringResource(Res.string.generate_cards_button_generate) }</ID>
+    <ID>Indentation:EditCardScreen.kt: </ID>
+    <ID>Indentation:EditDeckScreen.kt: </ID>
+    <ID>Indentation:GenerateCardsScreen.kt: </ID>
+    <ID>Kdoc:DeckGenerationComponents.kt:/** * Reusable AI/photo generation building blocks shared by the create-deck flow * (a brand-new deck) and the deck-detail flow (adding cards to an existing deck). */</ID>
+    <ID>LongMethod:CreateDeckViewModel.kt:CreateDeckViewModel$private fun createDeck</ID>
+    <ID>MagicNumber:DeckGenerationComponents.kt:1024</ID>
+    <ID>MatchingDeclarationName:DeckGenerationComponents.kt:AiGenerationOptionsDefaults</ID>
+    <ID>MaxLineLength:DeckDetailScreen.kt:verticalAlignment = Alignment.CenterVertically</ID>
+    <ID>MaxLineLength:EditDeckScreen.kt:value = "🎓 ${deck?.sourceType?.localizedDisplayName() ?: stringResource(Res.string.deck_source_manual)}"</ID>
+    <ID>MaximumLineLength:DeckDetailScreen.kt:// 1. Centers the pencil button vertically relative to the text block</ID>
+    <ID>MaximumLineLength:EditDeckScreen.kt:,</ID>
+    <ID>MultiLineIfElse:AddCardScreen.kt:stringResource(Res.string.addcard_hint_add_extra)</ID>
+    <ID>MultiLineIfElse:AddCardScreen.kt:stringResource(Res.string.addcard_hint_enter_word)</ID>
+    <ID>MultiLineIfElse:DeckDetailViewModel.kt:DeckDetailViewModel$cards</ID>
+    <ID>MultiLineIfElse:DeckDetailViewModel.kt:DeckDetailViewModel$cards.filterNot { it.id in inputs.removedIds }</ID>
+    <ID>MultiLineIfElse:ImportResultDialog.kt:Res.string.import_result_none_title</ID>
+    <ID>MultiLineIfElse:ImportResultDialog.kt:Res.string.import_result_title</ID>
+    <ID>MultilineLoop:DeckDetailViewModel.kt:DeckDetailViewModel$when (card.status) { CardStatus.Learned -&gt; learned++ CardStatus.Learning -&gt; learning++ CardStatus.New -&gt; new++ }</ID>
+    <ID>NoConsecutiveBlankLines:CreateDeckScreen.kt: </ID>
+    <ID>NoConsecutiveBlankLines:EditDeckScreen.kt: </ID>
+    <ID>NoUnusedImports:AddCardScreen.kt:com.nomi.app.feature.deck.ui.addCard.AddCardScreen.kt</ID>
+    <ID>NoUnusedImports:CreateDeckScreen.kt:com.nomi.app.feature.deck.ui.createDeck.CreateDeckScreen.kt</ID>
+    <ID>NoUnusedImports:GenerateCardsViewModel.kt:com.nomi.app.feature.deck.ui.generateCards.GenerateCardsViewModel.kt</ID>
+    <ID>NoWildcardImports:AddCardScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>NoWildcardImports:AddCardScreen.kt:import androidx.compose.runtime.*</ID>
+    <ID>NoWildcardImports:AddCardScreen.kt:import com.nomi.app.core.designsystem.components.*</ID>
+    <ID>NoWildcardImports:CreateDeckScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>NoWildcardImports:CreateDeckScreen.kt:import androidx.compose.runtime.*</ID>
+    <ID>NoWildcardImports:CreateDeckScreen.kt:import com.nomi.app.core.designsystem.components.*</ID>
+    <ID>NoWildcardImports:DeckCreationListScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>NoWildcardImports:DeckGenerationComponents.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>NoWildcardImports:DeckGenerationComponents.kt:import androidx.compose.runtime.*</ID>
+    <ID>NoWildcardImports:EditDeckScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>NoWildcardImports:EditDeckScreen.kt:import androidx.compose.runtime.*</ID>
+    <ID>NoWildcardImports:EditDeckScreen.kt:import com.nomi.app.core.designsystem.components.*</ID>
+    <ID>NoWildcardImports:GenerateCardsScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>NoWildcardImports:GenerateCardsScreen.kt:import androidx.compose.runtime.*</ID>
+    <ID>TooGenericExceptionCaught:AddCardViewModel.kt:AddCardViewModel$e: Exception</ID>
+    <ID>TooGenericExceptionCaught:CreateDeckViewModel.kt:CreateDeckViewModel$e: Exception</ID>
+    <ID>TooGenericExceptionCaught:GenerateCardsViewModel.kt:GenerateCardsViewModel$e: Exception</ID>
+    <ID>WildcardImport:AddCardScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>WildcardImport:AddCardScreen.kt:import androidx.compose.runtime.*</ID>
+    <ID>WildcardImport:AddCardScreen.kt:import com.nomi.app.core.designsystem.components.*</ID>
+    <ID>WildcardImport:CreateDeckScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>WildcardImport:CreateDeckScreen.kt:import androidx.compose.runtime.*</ID>
+    <ID>WildcardImport:CreateDeckScreen.kt:import com.nomi.app.core.designsystem.components.*</ID>
+    <ID>WildcardImport:DeckCreationListScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>WildcardImport:DeckGenerationComponents.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>WildcardImport:DeckGenerationComponents.kt:import androidx.compose.runtime.*</ID>
+    <ID>WildcardImport:EditDeckScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>WildcardImport:EditDeckScreen.kt:import androidx.compose.runtime.*</ID>
+    <ID>WildcardImport:EditDeckScreen.kt:import com.nomi.app.core.designsystem.components.*</ID>
+    <ID>WildcardImport:GenerateCardsScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>WildcardImport:GenerateCardsScreen.kt:import androidx.compose.runtime.*</ID>
+    <ID>Wrapping:EditDeckScreen.kt:(</ID>
+  </CurrentIssues>
+</SmellBaseline>

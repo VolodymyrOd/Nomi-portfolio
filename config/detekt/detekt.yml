@@ -1,0 +1,57 @@
+# Overrides on top of detekt's default config (buildUponDefaultConfig = true).
+# Existing violations are frozen in each module's detekt-baseline.xml; new code must be clean.
+
+naming:
+  FunctionNaming:
+    # Composable functions are PascalCase by the Compose API guidelines.
+    ignoreAnnotated: ['Composable']
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][A-Za-z0-9_]*'
+
+complexity:
+  LongParameterList:
+    # Stateless composables take state + callbacks as parameters by design.
+    ignoreAnnotated: ['Composable']
+    ignoreDefaultParameters: true
+  LongMethod:
+    ignoreAnnotated: ['Composable']
+  CyclomaticComplexMethod:
+    ignoreAnnotated: ['Composable']
+  TooManyFunctions:
+    ignorePrivate: true
+    ignoreAnnotatedFunctions: ['Composable', 'Preview']
+
+style:
+  MagicNumber:
+    # Dp/alpha/weight literals in UI code are layout, not magic.
+    ignoreAnnotated: ['Composable', 'Preview']
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+  UnusedPrivateFunction:
+    ignoreAnnotated: ['Preview']
+  MaxLineLength:
+    maxLineLength: 120
+    excludeCommentStatements: true
+  ReturnCount:
+    max: 4
+  WildcardImport:
+    active: true
+
+ktlint:
+  # The codebase is written without trailing commas; enforcing them would be a 1900-line diff
+  # with no review value.
+  TrailingCommaOnCallSite:
+    active: false
+  TrailingCommaOnDeclarationSite:
+    active: false
+  # Both rules collapse a parameter list onto one line whenever it fits. The codebase keeps one
+  # parameter per line for constructors and longer signatures, which diffs and reviews better.
+  FunctionSignature:
+    active: false
+  ClassSignature:
+    active: false
+  MaximumLineLength:
+    maxLineLength: 120
+  FunctionNaming:
+    # Covered by naming>FunctionNaming above, which understands @Composable.
+    active: false

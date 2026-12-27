@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ArgumentListWrapping:OnboardingScreen.kt:(Res.string.onboarding_step_interests)</ID>
+    <ID>ArgumentListWrapping:OnboardingScreen.kt:(Res.string.onboarding_step_learning)</ID>
+    <ID>ArgumentListWrapping:OnboardingScreen.kt:(Res.string.onboarding_step_level)</ID>
+    <ID>ArgumentListWrapping:OnboardingScreen.kt:(Res.string.onboarding_step_native)</ID>
+    <ID>ArgumentListWrapping:OnboardingScreen.kt:(step = 2, title = stringResource(Res.string.onboarding_step_native), isActive = nativeLanguage != null)</ID>
+    <ID>ArgumentListWrapping:OnboardingScreen.kt:(step = 3, title = stringResource(Res.string.onboarding_step_learning), isActive = learningLanguage != null)</ID>
+    <ID>ArgumentListWrapping:OnboardingScreen.kt:(step = 4, title = stringResource(Res.string.onboarding_step_level), isActive = selectedLevel != null)</ID>
+    <ID>ArgumentListWrapping:OnboardingScreen.kt:(step = 5, title = stringResource(Res.string.onboarding_step_interests), isActive = selectedInterests.isNotEmpty())</ID>
+    <ID>ArgumentListWrapping:OnboardingViewModel.kt:OnboardingViewModel$( interests.toList().map { it.topic }, learningLanguage, nativeLanguage, level )</ID>
+    <ID>ArgumentListWrapping:SignInScreen.kt:(Res.string.button_create_account)</ID>
+    <ID>ArgumentListWrapping:SignInScreen.kt:(Res.string.button_sign_in)</ID>
+    <ID>ArgumentListWrapping:SignInScreen.kt:(Res.string.signin_footer_have_account)</ID>
+    <ID>ArgumentListWrapping:SignInScreen.kt:(Res.string.signin_footer_new_here)</ID>
+    <ID>BinaryExpressionWrapping:OnboardingScreen.kt:learningLanguage != null</ID>
+    <ID>BinaryExpressionWrapping:OnboardingScreen.kt:nativeLanguage != null</ID>
+    <ID>BinaryExpressionWrapping:OnboardingScreen.kt:selectedLevel != null</ID>
+    <ID>FinalNewline:SignInViewModel.kt:com.nomi.app.feature.onboarding.ui.signIn.SignInViewModel.kt</ID>
+    <ID>Indentation:OnboardingScreen.kt: </ID>
+    <ID>LongMethod:OnboardingViewModel.kt:OnboardingViewModel$fun completeOnboarding</ID>
+    <ID>MagicNumber:OnboardingViewModel.kt:OnboardingViewModel$500</ID>
+    <ID>MaxLineLength:OnboardingScreen.kt:StepHeader(step = 2, title = stringResource(Res.string.onboarding_step_native), isActive = nativeLanguage != null)</ID>
+    <ID>MaxLineLength:OnboardingScreen.kt:StepHeader(step = 3, title = stringResource(Res.string.onboarding_step_learning), isActive = learningLanguage != null)</ID>
+    <ID>MaxLineLength:OnboardingScreen.kt:StepHeader(step = 4, title = stringResource(Res.string.onboarding_step_level), isActive = selectedLevel != null)</ID>
+    <ID>MaxLineLength:OnboardingScreen.kt:StepHeader(step = 5, title = stringResource(Res.string.onboarding_step_interests), isActive = selectedInterests.isNotEmpty())</ID>
+    <ID>MaxLineLength:SignInScreen.kt:text = if (isSignUp) stringResource(Res.string.button_sign_in) else stringResource(Res.string.button_create_account)</ID>
+    <ID>MaxLineLength:SignInScreen.kt:text = if (isSignUp) stringResource(Res.string.signin_footer_have_account) else stringResource(Res.string.signin_footer_new_here)</ID>
+    <ID>MaximumLineLength:OnboardingScreen.kt:)</ID>
+    <ID>MaximumLineLength:SignInScreen.kt:,</ID>
+    <ID>NewLineAtEndOfFile:SignInViewModel.kt:com.nomi.app.feature.onboarding.ui.signIn.SignInViewModel.kt</ID>
+    <ID>NoUnusedImports:SplashScreen.kt:com.nomi.app.feature.onboarding.ui.SplashScreen.kt</ID>
+    <ID>NoWildcardImports:OnboardingScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>NoWildcardImports:OnboardingScreen.kt:import androidx.compose.runtime.*</ID>
+    <ID>NoWildcardImports:SplashScreen.kt:import androidx.compose.animation.core.*</ID>
+    <ID>NoWildcardImports:SplashScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>NoWildcardImports:SplashScreen.kt:import androidx.compose.runtime.*</ID>
+    <ID>WildcardImport:OnboardingScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>WildcardImport:OnboardingScreen.kt:import androidx.compose.runtime.*</ID>
+    <ID>WildcardImport:SplashScreen.kt:import androidx.compose.animation.core.*</ID>
+    <ID>WildcardImport:SplashScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>WildcardImport:SplashScreen.kt:import androidx.compose.runtime.*</ID>
+  </CurrentIssues>
+</SmellBaseline>

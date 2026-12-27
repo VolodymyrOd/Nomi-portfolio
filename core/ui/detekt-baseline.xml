@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ArgumentListWrapping:Languages.kt:(Res.string.dialog_title_native_language)</ID>
+    <ID>BinaryExpressionWrapping:Languages.kt:target == LanguageTarget.From</ID>
+    <ID>FinalNewline:Languages.kt:com.nomi.app.core.ui.components.Languages.kt</ID>
+    <ID>MaxLineLength:Languages.kt:title</ID>
+    <ID>MaximumLineLength:Languages.kt:(</ID>
+    <ID>MultiLineIfElse:Languages.kt:stringResource( Res.string.dialog_title_learning_language )</ID>
+    <ID>MultiLineIfElse:Languages.kt:stringResource(Res.string.dialog_title_native_language)</ID>
+    <ID>NewLineAtEndOfFile:Languages.kt:com.nomi.app.core.ui.components.Languages.kt</ID>
+    <ID>NoConsecutiveBlankLines:Languages.kt: </ID>
+    <ID>NoUnusedImports:LanguagePickerDialog.kt:com.nomi.app.core.ui.components.LanguagePickerDialog.kt</ID>
+  </CurrentIssues>
+</SmellBaseline>

@@ -1,0 +1,70 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ArgumentListWrapping:LearningPathCard.kt:( Res.string.study_stage_progress_format, cardsStageDone, totalWords )</ID>
+    <ID>ArgumentListWrapping:LearningPathCard.kt:( Res.string.study_stage_progress_format, typingStageDone, totalWords )</ID>
+    <ID>ArgumentListWrapping:PracticeScreen.kt:( Res.plurals.study_practice_answered, answered, answered )</ID>
+    <ID>ArgumentListWrapping:StudyScreen.kt:( Res.plurals.study_cards_left, remainingCards, remainingCards )</ID>
+    <ID>ArgumentListWrapping:StudyScreen.kt:(Res.string.study_hint_tap_more)</ID>
+    <ID>ArgumentListWrapping:StudyViewModel.kt:StudyViewModel$( allCards, statesById, todayEpochDay(), priorityDeckIds = hardDeckIds )</ID>
+    <ID>ArgumentListWrapping:StudyViewModel.kt:StudyViewModel$( cards, statesById, todayEpochDay(), priorityDeckIds = hardDeckIds )</ID>
+    <ID>ArgumentListWrapping:SwipeableFlashCardStack.kt:(Res.string.button_rating_again)</ID>
+    <ID>ArgumentListWrapping:SwipeableFlashCardStack.kt:(Res.string.button_rating_easy)</ID>
+    <ID>ArgumentListWrapping:SwipeableFlashCardStack.kt:(Res.string.button_rating_good)</ID>
+    <ID>ArgumentListWrapping:SwipeableFlashCardStack.kt:(Res.string.swipe_hint_again_format, stringResource(Res.string.button_rating_again))</ID>
+    <ID>ArgumentListWrapping:SwipeableFlashCardStack.kt:(Res.string.swipe_hint_easy_format, stringResource(Res.string.button_rating_easy))</ID>
+    <ID>ArgumentListWrapping:SwipeableFlashCardStack.kt:(Res.string.swipe_hint_good_format, stringResource(Res.string.button_rating_good))</ID>
+    <ID>ArgumentListWrapping:TypingCardView.kt:( Res.string.quiz_wrong_format, QuizEngine.answerText(card, front) )</ID>
+    <ID>BlankLineBetweenWhenConditions:PracticeScreen.kt:when (viewModel.mode) { PracticeMode.Quiz -&gt; QuizCardView( card = item.card, front = item.front, // Distractors come from every word, not just the ones still in the // queue, so the options stay varied as words are learned. pool = uiState.quizPool, attempt = session.cardsStudied, deckName = if (uiState.isAllCardsMode) uiState.deckNamesById[item.card.deckId] else null, onAnswered = { viewModel.applyRating(it) }, onSpeakWord = { viewModel.speakWord(it) }, language = uiState.deckLanguages[item.card.deckId], // Question views read top-down, so anchor them to the top instead // of the box's centered default. modifier = Modifier.fillMaxWidth().align(Alignment.TopCenter) ) PracticeMode.Cards -&gt; PracticeFlashcards( viewModel = viewModel, modifier = Modifier.fillMaxSize() ) PracticeMode.Typing -&gt; TypingCardView( card = item.card, // Always the translation up front (see the queue builder), so this // drills production just like the typing stage does. front = item.front, attempt = session.cardsStudied, deckName = if (uiState.isAllCardsMode) uiState.deckNamesById[item.card.deckId] else null, onAnswered = { viewModel.applyRating(it) }, onSpeakWord = { viewModel.speakWord(it) }, language = uiState.deckLanguages[item.card.deckId], // Reads top-down like the quiz, so anchor it to the top. modifier = Modifier.fillMaxWidth().align(Alignment.TopCenter) ) }</ID>
+    <ID>BlankLineBetweenWhenConditions:PracticeScreen.kt:when { revealState.isFullyRevealed -&gt; stringResource(Res.string.study_hint_rate) // Only count sections the user can actually reveal; absent sections are // pre-marked revealed and must not trigger "tap more". (hasDescription &amp;&amp; revealState.descriptionRevealed) || (hasBack &amp;&amp; revealState.translationRevealed) -&gt; stringResource(Res.string.study_hint_tap_more) else -&gt; stringResource(Res.string.study_hint_tap_reveal) }</ID>
+    <ID>BlankLineBetweenWhenConditions:StudyScreen.kt:when (completion) { is Completion.Remaining -&gt; StudyStageDialog( emoji = "💪", title = stringResource(Res.string.study_remaining_title), message = pluralStringResource( Res.plurals.study_remaining_message, completion.wordCount, completion.wordCount ), primaryText = stringResource(Res.string.study_remaining_continue), onPrimary = { viewModel.restartWithRemaining() }, secondaryText = stringResource(Res.string.button_done), onSecondary = onNavigateBack, onDismiss = { stageDialogDismissed = true } ) Completion.CardsStageDone -&gt; StudyStageDialog( emoji = "🎉", title = stringResource(Res.string.study_stage_cards_done_title), message = stringResource(Res.string.study_stage_cards_done_message), primaryText = stringResource(Res.string.study_stage_cards_done_continue), onPrimary = { viewModel.startTypingStage() }, secondaryText = stringResource(Res.string.button_done), onSecondary = onNavigateBack, onDismiss = { stageDialogDismissed = true } ) Completion.AllDone, null -&gt; Unit }</ID>
+    <ID>BlankLineBetweenWhenConditions:StudyScreen.kt:when { flashcardItem != null -&gt; SwipeableFlashCardStack( items = session.items, currentIndex = session.currentIndex, // Label each card with its deck only in the mixed "All cards" session; // a single-deck run already names the deck in the top bar. deckNamesById = if (uiState.isAllCardsMode) uiState.deckNamesById else emptyMap(), deckLanguagesById = uiState.deckLanguages, revealState = revealState, pendingSwipe = pendingSwipe, onSectionTap = { handleSectionTap(it) }, onSwiped = { viewModel.applyRating(it) }, onPendingSwipeConsumed = { pendingSwipe = null }, onSpeakWord = { viewModel.speakWord(it) }, modifier = Modifier.fillMaxSize() ) typingItem != null -&gt; TypingCardView( card = typingItem.card, // Typing always drills production: the translation is the prompt, // and the learner types the word in the learning language. front = typingItem.front, attempt = session.cardsStudied, deckName = if (uiState.isAllCardsMode) uiState.deckNamesById[typingItem.card.deckId] else null, onAnswered = { viewModel.applyRating(it) }, onSpeakWord = { viewModel.speakWord(it) }, language = uiState.deckLanguages[typingItem.card.deckId], modifier = Modifier.fillMaxWidth().align(Alignment.TopCenter) ) uiState.isLoaded -&gt; { // The stage's queue is exhausted; the dialog above decides what's next, // and this card is the fallback once it's dismissed. CompletionCard( cardsStudied = cardsStudied, awaitingNewDayWords = uiState.awaitingNewDayWords, onDone = onNavigateBack ) } }</ID>
+    <ID>BlankLineBetweenWhenConditions:StudyScreen.kt:when { revealState.isFullyRevealed -&gt; stringResource(Res.string.study_hint_rate) // Only count sections the user can actually reveal; absent // sections are pre-marked revealed and must not trigger "tap more". (hasDescription &amp;&amp; revealState.descriptionRevealed) || (hasBack &amp;&amp; revealState.translationRevealed) -&gt; stringResource(Res.string.study_hint_tap_more) else -&gt; stringResource(Res.string.study_hint_tap_reveal) }</ID>
+    <ID>BlankLineBetweenWhenConditions:StudyViewModel.kt:StudyViewModel$when (_uiState.value.stage) { StudyStage.Cards -&gt; StageQueueBuilder.buildCardsQueue( allCards, statesById, todayEpochDay(), struggled = struggledThisPass, priorityDeckIds = hardDeckIds ) StudyStage.Typing -&gt; StageQueueBuilder.buildTypingQueue(allCards, statesById, hardDeckIds) }</ID>
+    <ID>BlankLineBetweenWhenConditions:StudyViewModel.kt:StudyViewModel$when (stage) { StudyStage.Cards -&gt; when { remainingCards.isNotEmpty() -&gt; Completion.Remaining(remainingCards.distinctBy { it.card.id }.size) remainingTyping.isNotEmpty() -&gt; Completion.CardsStageDone else -&gt; Completion.AllDone } StudyStage.Typing -&gt; if (remainingTyping.isEmpty()) Completion.AllDone else Completion.Remaining(remainingTyping.size) }</ID>
+    <ID>BlankLineBetweenWhenConditions:StudyViewModel.kt:StudyViewModel$when { remainingCards.isNotEmpty() -&gt; Completion.Remaining(remainingCards.distinctBy { it.card.id }.size) remainingTyping.isNotEmpty() -&gt; Completion.CardsStageDone else -&gt; Completion.AllDone }</ID>
+    <ID>BlankLineBetweenWhenConditions:SwipeableFlashCardStack.kt:RevealState$when (section) { TappedSection.Description -&gt; { if (!descriptionRevealed) { copy(revealOrder = section, descriptionRevealed = true) } else { revealNext() } } TappedSection.Translation -&gt; { if (!translationRevealed) { copy(revealOrder = section, translationRevealed = true) } else { revealNext() } } TappedSection.Card -&gt; { copy(revealOrder = section).revealNext() } }</ID>
+    <ID>BlankLineBetweenWhenConditions:SwipeableFlashCardStack.kt:RevealState$when { // Nothing revealed yet - reveal based on order !descriptionRevealed &amp;&amp; !translationRevealed -&gt; { when (revealOrder) { TappedSection.Translation -&gt; copy(translationRevealed = true) else -&gt; copy(descriptionRevealed = true) // Card or Description } } // One revealed - reveal the other descriptionRevealed &amp;&amp; !translationRevealed -&gt; copy(translationRevealed = true) !descriptionRevealed &amp;&amp; translationRevealed -&gt; copy(descriptionRevealed = true) else -&gt; this }</ID>
+    <ID>BlankLineBetweenWhenConditions:TypingCardView.kt:when { !submitted -&gt; { Row(Modifier.fillMaxWidth()) { NomiSecondaryButton( text = stringResource(Res.string.button_skip), onClick = { onAnswered(CardRating.Again) }, modifier = Modifier.weight(1f) ) Spacer(modifier = Modifier.width(16.dp)) NomiPrimaryButton( text = stringResource(Res.string.button_check), onClick = { if (typed.isNotBlank()) submitted = true }, modifier = Modifier.weight(1f) ) } } isCorrect -&gt; Text( text = stringResource(Res.string.quiz_correct_label), style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold), color = NomiColors.RatingEasy ) else -&gt; { Text( text = stringResource( Res.string.quiz_wrong_format, QuizEngine.answerText(card, front) ), style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold), color = NomiColors.RatingAgain, textAlign = TextAlign.Center ) Spacer(modifier = Modifier.height(12.dp)) NomiPrimaryButton( text = stringResource(Res.string.button_continue), onClick = { onAnswered(CardRating.Again) }, modifier = Modifier.fillMaxWidth() ) } }</ID>
+    <ID>FinalNewline:Constants.kt:com.nomi.app.feature.study.ui.Constants.kt</ID>
+    <ID>FinalNewline:TypingCardView.kt:com.nomi.app.feature.study.ui.tabs.TypingCardView.kt</ID>
+    <ID>Indentation:LearningPathCard.kt: </ID>
+    <ID>Indentation:PracticeScreen.kt: </ID>
+    <ID>Indentation:StudyScreen.kt: </ID>
+    <ID>Indentation:StudyViewModel.kt:StudyViewModel$ </ID>
+    <ID>Kdoc:StudyCardChrome.kt:/** * Shared card chrome for the study modes (flashcard, typing, quiz), so the deck label, * the transcription+speaker row and the speaker touch target look identical no matter * which mode the learner is in. */</ID>
+    <ID>MagicNumber:StudyViewModel.kt:StudyViewModel$100</ID>
+    <ID>MaxLineLength:StudyScreen.kt:(hasBack &amp;&amp; revealState.translationRevealed)</ID>
+    <ID>MaxLineLength:SwipeableFlashCardStack.kt:label = stringResource(Res.string.swipe_hint_again_format, stringResource(Res.string.button_rating_again))</ID>
+    <ID>MaxLineLength:SwipeableFlashCardStack.kt:label = stringResource(Res.string.swipe_hint_easy_format, stringResource(Res.string.button_rating_easy))</ID>
+    <ID>MaxLineLength:SwipeableFlashCardStack.kt:label = stringResource(Res.string.swipe_hint_good_format, stringResource(Res.string.button_rating_good))</ID>
+    <ID>MaximumLineLength:StudyScreen.kt:)</ID>
+    <ID>MaximumLineLength:SwipeableFlashCardStack.kt:,</ID>
+    <ID>MultiLineIfElse:LearningPathCard.kt:Modifier</ID>
+    <ID>MultiLineIfElse:PracticeScreen.kt:null</ID>
+    <ID>MultiLineIfElse:PracticeScreen.kt:uiState.deckNamesById[item.card.deckId]</ID>
+    <ID>MultiLineIfElse:StudyScreen.kt:stringResource(Res.string.study_stage_cards)</ID>
+    <ID>MultiLineIfElse:StudyScreen.kt:stringResource(Res.string.study_stage_typing)</ID>
+    <ID>MultiLineIfElse:StudyViewModel.kt:StudyViewModel$(overall.reviewsToday - it.session.cardsStudied) .coerceAtLeast(0)</ID>
+    <ID>MultiLineIfElse:StudyViewModel.kt:StudyViewModel$Completion.AllDone</ID>
+    <ID>MultiLineIfElse:StudyViewModel.kt:StudyViewModel$Completion.Remaining(remainingTyping.size)</ID>
+    <ID>MultiLineIfElse:StudyViewModel.kt:StudyViewModel$StageQueueBuilder.buildTypingQueue(allCards, statesById)</ID>
+    <ID>MultiLineIfElse:StudyViewModel.kt:StudyViewModel$computeCompletion(stage, mode)</ID>
+    <ID>MultiLineIfElse:StudyViewModel.kt:StudyViewModel$emptyList()</ID>
+    <ID>MultiLineIfElse:StudyViewModel.kt:StudyViewModel$it.studiedTodayBaseline</ID>
+    <ID>MultiLineIfElse:StudyViewModel.kt:StudyViewModel$null</ID>
+    <ID>MultiLineIfElse:StudyViewModel.kt:StudyViewModel$state.session</ID>
+    <ID>MultiLineIfElse:StudyViewModel.kt:StudyViewModel$state.studiedTodayBaseline</ID>
+    <ID>MultiLineIfElse:StudyViewModel.kt:StudyViewModel$state.studiedTodayBaseline + state.session.cardsStudied</ID>
+    <ID>MultiLineIfElse:SwipeableFlashCardStack.kt:0f</ID>
+    <ID>NewLineAtEndOfFile:Constants.kt:com.nomi.app.feature.study.ui.Constants.kt</ID>
+    <ID>NewLineAtEndOfFile:TypingCardView.kt:com.nomi.app.feature.study.ui.tabs.TypingCardView.kt</ID>
+    <ID>NoConsecutiveBlankLines:QuizCardView.kt: </ID>
+    <ID>NoConsecutiveBlankLines:SwipeableFlashCardStack.kt: </ID>
+    <ID>NoConsecutiveBlankLines:TypingCardView.kt: </ID>
+    <ID>NoMultipleSpaces:SwipeableFlashCardStack.kt:TappedSection.Card$ </ID>
+    <ID>NoMultipleSpaces:SwipeableFlashCardStack.kt:TappedSection.Translation$ </ID>
+    <ID>NoUnusedImports:SwipeableFlashCardStack.kt:com.nomi.app.feature.study.ui.tabs.SwipeableFlashCardStack.kt</ID>
+  </CurrentIssues>
+</SmellBaseline>

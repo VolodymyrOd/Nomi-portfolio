@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Declared explicitly: the URL and YouTube imports call out directly, so this can't be
+         left to arrive by manifest merge from a dependency that might later be dropped. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Lets ConnectivityChecker read the active network before a card generation starts,
+         so an offline learner gets "no internet" instead of a request timeout. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Firebase Analytics collects the advertising ID for attribution/audience reporting;
+         without this the SDK is silently denied the ID on API 33+. -->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <!-- Package visibility (API 30+). Without this the platform hides every TTS engine
+         from us, TextToSpeech's constructor finds no engine to bind, init reports ERROR
+         and TextToSpeechService goes permanently silent — the speaker button on the study
+         cards does nothing at all. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".NomiApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity
+            android:exported="true"
+            android:name=".MainActivity"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Study reminders run via WorkManager (persists across reboots on its own);
+             this receiver only re-arms work whose wall-clock target shifted.
+             The class lives in the shared module's androidMain. -->
+        <receiver
+            android:name="com.nomi.app.core.notifications.ReminderRescheduleReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Glance ships two action-trampoline activities that it only ever targets from
+             inside a LazyColumn/LazyVerticalGrid (see ApplyAction.getFillInIntentForAction).
+             NomiGlanceWidget has no lazy collection and no callback/broadcast action, so the
+             app never builds a PendingIntent for either of them - but they were still in the
+             manifest, and anything that launches an activity by name (app-scanning bots did
+             exactly this on 1.0.3) hits them with a bare Intent and crashes in onCreate:
+             "List adapter activity trampoline invoked without specifying target intent".
+             Removing them makes that launch impossible. Restore both entries if the widget
+             ever gains a lazy list with actionRunCallback/actionSendBroadcast items. -->
+        <activity
+            android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+            tools:node="remove" />
+        <activity
+            android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+            tools:node="remove" />
+
+        <!-- Home-screen widget (Glance); the receiver class lives in the shared module. -->
+        <receiver
+            android:name="com.nomi.app.core.widget.NomiWidgetReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/nomi_widget_info" />
+        </receiver>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/nomi_file_paths" />
+        </provider>
+    </application>
+
+</manifest>

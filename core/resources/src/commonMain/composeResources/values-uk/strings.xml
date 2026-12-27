@@ -1,0 +1,575 @@
+<!-- Note: Please avoid using backslashes (\) before apostrophes/single quotes. -->
+<resources>
+    <!-- Splash -->
+    <string name="splash_tagline">Вивчай слова, які запам'ятовуються надовго.</string>
+    <string name="splash_footer">інтервальне повторення · v%1$s</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Налаштуй свій профіль</string>
+    <string name="onboarding_subtitle">Усе це можна змінити пізніше в профілі.</string>
+    <string name="onboarding_step_appearance">ЗОВНІШНІЙ ВИГЛЯД</string>
+    <string name="onboarding_step_learning">Я ВИВЧАЮ</string>
+    <string name="onboarding_step_native">Я РОЗМОВЛЯЮ</string>
+    <string name="onboarding_step_level">МІЙ РІВЕНЬ</string>
+    <string name="onboarding_theme_light">Світла</string>
+    <string name="onboarding_theme_dark">Темна</string>
+    <string name="onboarding_theme_system">Системна</string>
+    <string name="onboarding_search_learning_placeholder">🔍  Пошук мов...</string>
+    <string name="onboarding_search_native_placeholder">🔍  Пошук вашої мови...</string>
+    <string name="onboarding_level_hint">Не впевнені? Оберіть приблизний рівень — його завжди можна змінити.</string>
+    <string name="hint_languages_must_differ">Рідна мова та мова, яку ви вивчаєте, мають відрізнятися.</string>
+    <string name="onboarding_select_languages_cta">Заповніть усю інформацію, щоб продовжити</string>
+    <string name="onboarding_step_interests">МОЇ ІНТЕРЕСИ</string>
+    <string name="onboarding_interests_hint">Оберіть улюблені теми — ми використаємо їх для створення наступних колод.</string>
+    <string name="interest_travel">Подорожі</string>
+    <string name="interest_food">Їжа та кулінарія</string>
+    <string name="interest_sports">Спорт</string>
+    <string name="interest_music">Музика</string>
+    <string name="interest_movies">Кіно та серіали</string>
+    <string name="interest_technology">Технології</string>
+    <string name="interest_business">Бізнес і робота</string>
+    <string name="interest_health">Здоров'я та фітнес</string>
+    <string name="interest_nature">Природа та тварини</string>
+    <string name="interest_art">Мистецтво та культура</string>
+
+    <!-- Language proficiency levels (CEFR) -->
+    <string name="level_a1">Початковий</string>
+    <string name="level_a2">Елементарний</string>
+    <string name="level_b1">Середній</string>
+    <string name="level_b2">Вищий</string>
+    <string name="level_c1">Просунутий</string>
+    <string name="level_c2">Досконалий</string>
+
+    <!-- Sign in -->
+    <string name="welcome_title">З поверненням</string>
+    <string name="signin_subtitle">Увійдіть, щоб синхронізувати колоди та серію.</string>
+    <string name="field_email_label">Електронна пошта</string>
+    <string name="field_email_placeholder">app@nomi.com</string>
+    <string name="field_password_label">Пароль</string>
+    <string name="signin_forgot_password">Забули пароль?</string>
+    <string name="signin_button_loading">Вхід…</string>
+    <string name="button_create_account">Створити акаунт</string>
+    <string name="button_sign_in">Увійти</string>
+    <string name="common_or">АБО</string>
+    <string name="signin_continue_with_apple">Продовжити з Apple</string>
+    <string name="signin_continue_with_google">Продовжити з Google</string>
+    <string name="signin_footer_have_account">Вже є акаунт? </string>
+    <string name="signin_footer_new_here">Вперше тут? </string>
+    <string name="signin_skip_guest">Пропустити — продовжити як гість</string>
+
+    <string name="button_continue">Продовжити</string>
+    <string name="button_save">Зберегти</string>
+    <string name="button_cancel">Скасувати</string>
+    <string name="button_study">Вчити</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Головна</string>
+    <string name="nav_statistics">Статистика</string>
+    <string name="nav_profile">Профіль</string>
+
+    <!-- Home -->
+    <string name="home_title">Готові повторити?</string>
+    <string name="home_your_decks">Твої колоди</string>
+    <string name="home_new_deck">Нова колода</string>
+    <string name="home_hero_greeting">Раді вас бачити 👋</string>
+    <string name="home_cards_waiting">карток очікує</string>
+    <string name="home_all_caught_up">Усе повторено 🎉</string>
+    <string name="home_start_studying">Почати навчання</string>
+    <string name="home_today">Сьогодні</string>
+    <string name="home_add_cards">Додати картки</string>
+    <string name="home_empty_title">Колод ще немає</string>
+    <string name="home_empty_message">Створи першу колоду — Nomi перетворить її на картки, які можна вчити щодня.</string>
+    <string name="home_empty_cta">Створити першу колоду</string>
+    <string name="home_archived_decks">Архівні</string>
+    <string name="home_archive_dialog_title">Архівувати колоду?</string>
+    <string name="home_archive_dialog_message">«%1$s» переміститься до архівних колод. Ти зможеш відновити її будь-коли.</string>
+    <string name="home_archive_dialog_confirm">Архівувати</string>
+    <string name="home_archive_dialog_cancel">Скасувати</string>
+    <string name="study_deck_archived_toast">«%1$s» заархівовано 🎉</string>
+    <string name="home_greeting_format">%1$s, %2$s</string>
+
+    <!-- Days of week -->
+    <string name="day_monday">Понеділок</string>
+    <string name="day_tuesday">Вівторок</string>
+    <string name="day_wednesday">Середа</string>
+    <string name="day_thursday">Четвер</string>
+    <string name="day_friday">П'ятниця</string>
+    <string name="day_saturday">Субота</string>
+    <string name="day_sunday">Неділя</string>
+
+    <!-- Parts of day -->
+    <string name="part_morning">ранок</string>
+    <string name="part_afternoon">день</string>
+    <string name="part_evening">вечір</string>
+    <string name="part_night">ніч</string>
+
+    <plurals name="home_cards_count">
+        <item quantity="one">%1$d слово</item>
+        <item quantity="few">%1$d слова</item>
+        <item quantity="many">%1$d слів</item>
+        <item quantity="other">%1$d слова</item>
+    </plurals>
+
+    <string name="deck_completed_badge">Готово ✓</string>
+    <string name="home_streak_label">днів поспіль</string>
+    <string name="home_today_label">сьогодні</string>
+    <string name="deck_summary_format">%1$s · %2$d%</string>
+
+    <!-- Deck source types -->
+    <string name="deck_source_level_preset">Готовий рівень</string>
+    <string name="deck_source_photo_import">Імпорт з фото</string>
+    <string name="deck_source_text_import">Імпорт з тексту</string>
+    <string name="deck_source_ai_generated">Згенеровано ШІ</string>
+    <string name="deck_source_manual">Вручну</string>
+    <string name="deck_source_youtube">YouTube</string>
+    <string name="deck_source_file_import">Імпорт файлу</string>
+    <string name="deck_source_url_import">Веб-сторінка</string>
+    <string name="deck_source_pdf_import">PDF</string>
+
+    <!-- Create deck -->
+    <string name="create_deck_title">Створити колоду</string>
+    <string name="field_deck_name_label">Назва колоди</string>
+    <string name="field_deck_name_placeholder">напр. Розмови в ресторані</string>
+    <string name="create_deck_section_languages">МОВИ</string>
+    <string name="create_deck_section_difficulty">РІВЕНЬ СКЛАДНОСТІ</string>
+    <string name="create_deck_level_override_hint">з профілю · змінити тут</string>
+    <string name="create_deck_section_word_count">КІЛЬКІСТЬ СЛІВ</string>
+    <string name="create_deck_generating_ai">Генеруємо вашу колоду…</string>
+    <string name="create_deck_section_file">ФАЙЛ</string>
+    <string name="field_youtube_url_label">URL YouTube</string>
+    <string name="field_youtube_url_placeholder">https://youtube.com/watch?v=...</string>
+    <string name="create_deck_section_photo">ФОТО</string>
+    <string name="create_deck_scanning_photo">Сканування фото на наявність слів…</string>
+    <string name="create_deck_section_text">ТЕКСТ</string>
+    <string name="create_deck_text_placeholder">Вставте або введіть свій текст тут…</string>
+    <string name="create_deck_processing_text">Вилучення слів з тексту…</string>
+    <string name="create_deck_skip_learned_deleted">Пропустити вивчені та видалені слова</string>
+    <string name="create_deck_name_hint">Назвіть колоду, щоб продовжити</string>
+    <string name="button_generating">Генерування…</string>
+    <string name="button_scanning">Сканування…</string>
+    <string name="create_deck_button_generate">✨ Згенерувати колоду</string>
+    <string name="create_deck_button_upload">Завантажити і створити</string>
+    <string name="create_deck_button_scan">Сканувати і створити</string>
+    <string name="create_deck_button_text_create">✨ Створити колоду</string>
+    <string name="button_import">Імпортувати</string>
+    <string name="dialog_title_learning_language">Я вивчаю</string>
+    <string name="dialog_title_native_language">Я розмовляю</string>
+    <string name="button_change">Змінити</string>
+    <string name="create_deck_file_tap_browse">Натисніть, щоб обрати файл</string>
+    <string name="create_deck_file_types_hint">PDF, DOCX або TXT · до 20 МБ</string>
+    <string name="create_deck_button_take_photo">📷 Зробити фото</string>
+    <string name="create_deck_button_gallery">🖼️ Галерея</string>
+    <string name="create_deck_error_fallback">Не вдалося згенерувати колоду. Спробуйте ще раз.</string>
+
+    <!-- Імпорт з URL / YouTube / PDF -->
+    <string name="field_url_label">Посилання на сторінку</string>
+    <string name="field_url_placeholder">https://example.com/article</string>
+    <string name="create_deck_section_pdf">PDF</string>
+    <string name="create_deck_pdf_tap_browse">Торкніться, щоб обрати PDF</string>
+    <string name="create_deck_pdf_types_hint">PDF · до 20 МБ</string>
+    <string name="create_deck_youtube_captions_hint">Слова беруться із субтитрів відео, тож вони мають бути увімкнені.</string>
+    <string name="create_deck_reading_url">Читаємо сторінку…</string>
+    <string name="create_deck_reading_youtube">Завантажуємо транскрипт…</string>
+    <string name="create_deck_reading_pdf">Читаємо PDF…</string>
+    <string name="create_deck_name_optional_hint">Залиште назву порожньою, щоб узяти заголовок джерела</string>
+    <string name="create_deck_untitled_import">Імпортована колода</string>
+    <string name="button_importing">Імпортуємо…</string>
+    <string name="import_error_invalid_url">Посилання виглядає некоректним. Перевірте його та спробуйте ще раз.</string>
+    <string name="import_error_invalid_youtube_url">Це не посилання на відео YouTube.</string>
+    <string name="import_error_network">Не вдалося з'єднатися із сайтом. Перевірте інтернет і спробуйте ще раз.</string>
+    <string name="import_error_bad_response">Сайт не дозволив прочитати цю сторінку. Спробуйте інше посилання.</string>
+    <string name="import_error_no_text">На цій сторінці замало тексту, щоб створити колоду.</string>
+    <string name="import_error_no_transcript">У цього відео немає доступних субтитрів. Спробуйте відео із субтитрами.</string>
+    <string name="import_error_pdf_unreadable">Не вдалося прочитати текст із цього PDF.</string>
+    <string name="field_language_search_placeholder">Пошук мови...</string>
+    <string name="empty_no_languages_found">Мов не знайдено</string>
+
+    <!-- Deck creation method list -->
+    <string name="deck_creation_list_title">Нова колода з</string>
+    <string name="create_method_photo">Фото</string>
+    <string name="create_method_text">Текст</string>
+    <string name="create_method_file">Файл</string>
+    <string name="create_method_ai">ШІ</string>
+    <string name="create_method_url">Веб-сторінка</string>
+    <!-- Коротка форма для вузьких чипів «додати картки» на екрані колоди -->
+    <string name="create_method_url_short">Веб</string>
+    <string name="create_method_youtube">YouTube</string>
+    <string name="create_method_pdf">PDF</string>
+
+    <!-- Deck detail -->
+    <string name="deck_detail_fallback_title">Колода</string>
+    <string name="deck_detail_level_tag">%1$s · %2$s</string>
+    <string name="deck_detail_updated_format">%1$s · оновлено %2$s</string>
+    <string name="deck_detail_updated_recently">нещодавно</string>
+    <string name="deck_detail_archived_banner">Ця колода в архіві · лише перегляд</string>
+    <string name="deck_detail_section_add_cards">ДОДАТИ КАРТКИ</string>
+    <string name="generate_cards_title">Додати картки</string>
+    <string name="generate_cards_button_generate">✨ Згенерувати картки</string>
+    <string name="generate_cards_button_scan">Сканувати й додати</string>
+    <string name="generate_cards_button_text">✨ Додати картки</string>
+
+    <!-- Import result popup -->
+    <string name="import_result_title">Картки додано</string>
+    <string name="import_result_none_title">Нових слів немає</string>
+    <plurals name="import_result_added">
+        <item quantity="one">Додано %1$d нове слово</item>
+        <item quantity="other">Додано %1$d нових слів</item>
+    </plurals>
+    <plurals name="import_result_skipped">
+        <item quantity="one">Пропущено %1$d слово — воно вже у вас є</item>
+        <item quantity="other">Пропущено %1$d слів — вони вже у вас є</item>
+    </plurals>
+    <string name="button_got_it">Зрозуміло</string>
+    <string name="deck_detail_words_count_format">СЛОВА · %1$d</string>
+    <string name="deck_detail_empty_cards">Ще немає карток. Додайте першу вгорі.</string>
+    <string name="button_sort">Сортувати ▾</string>
+    <string name="deck_detail_mastery_label">Опанування</string>
+    <string name="deck_detail_legend_learned_format">%1$d вивчено</string>
+    <string name="deck_detail_legend_learning_format">%1$d вивчається</string>
+    <string name="deck_detail_legend_new_format">%1$d нових</string>
+    <string name="button_edit_card">Редагувати картку</string>
+    <string name="deck_detail_study_count_format">Вчити %1$d</string>
+    <string name="button_delete">Видалити</string>
+    <string name="button_reset">Очистити</string>
+    <plurals name="deck_detail_removed_count">
+        <item quantity="one">Прибрано %1$d слово</item>
+        <item quantity="other">Прибрано %1$d слова</item>
+    </plurals>
+    <string name="deck_detail_delete_dialog_title">Видалити слова?</string>
+    <plurals name="deck_detail_delete_dialog_message">
+        <item quantity="one">Видалити %1$d слово з цієї колоди?</item>
+        <item quantity="other">Видалити %1$d слова з цієї колоди?</item>
+    </plurals>
+
+    <!-- Card status -->
+    <string name="card_status_new">Нове</string>
+    <string name="card_status_learning">Вивчається</string>
+    <string name="card_status_learned">Вивчено</string>
+
+    <!-- Sort order -->
+    <string name="deck_detail_sort_title">Сортувати слова</string>
+    <string name="deck_detail_status_dialog_title">Статус слова</string>
+    <string name="card_sort_default">Нещодавно додані</string>
+    <string name="card_sort_alphabetical">За абеткою (А → Я)</string>
+    <string name="card_sort_alphabetical_desc">За абеткою (Я → А)</string>
+    <string name="card_sort_status">За статусом</string>
+
+    <!-- Add card -->
+    <string name="addcard_title">Додати картку</string>
+    <string name="addcard_option_new_card">Нова</string>
+    <string name="addcard_ai_fill_hint">Введіть слово і натисніть ✨ — AI заповнить решту</string>
+    <string name="addcard_ai_error_empty">AI нічого не повернув для цього слова. Спробуйте ще раз.</string>
+    <string name="field_word_label">Слово</string>
+    <string name="field_word_placeholder">напр. чайка</string>
+    <string name="field_transcription_label">Транскрипція</string>
+    <string name="field_transcription_placeholder">напр. /ˈsiːɡʌl/</string>
+    <string name="field_translation_label">Переклад</string>
+    <string name="field_description_label">Опис</string>
+    <string name="field_example_label">Речення-приклад</string>
+    <string name="field_example_placeholder">напр. A seagull flew over the harbor.</string>
+    <string name="addcard_section_picture">ЗОБРАЖЕННЯ</string>
+    <string name="button_camera">Камера</string>
+    <string name="button_gallery">Галерея</string>
+    <string name="addcard_validation_word">● слово</string>
+    <string name="addcard_validation_extra">● переклад / опис</string>
+    <string name="addcard_hint_enter_word">Спершу введіть слово</string>
+    <string name="addcard_hint_add_extra">Додайте переклад, опис або зображення</string>
+
+    <!-- Edit card -->
+    <string name="editcard_title">Редагувати картку</string>
+    <string name="editcard_field_word_label">СЛОВО</string>
+    <string name="field_word_placeholder_enter">Введіть слово</string>
+    <string name="editcard_field_translation_label">ПЕРЕКЛАД</string>
+    <string name="field_translation_placeholder_enter">Введіть переклад</string>
+    <string name="editcard_field_description_label">ОПИС</string>
+    <string name="editcard_description_example_placeholder">Вежа з яскравим світлом, яка вказує шлях кораблям уночі.</string>
+    <string name="editcard_field_example_label">РЕЧЕННЯ-ПРИКЛАД</string>
+    <string name="editcard_photo_placeholder_label">фото</string>
+    <string name="editcard_field_notes_label">НОТАТКИ</string>
+    <string name="editcard_notes_placeholder">Побачено у відео про подорож до Лісабона.</string>
+    <string name="button_save_changes">Зберегти зміни</string>
+
+    <!-- Edit deck -->
+    <string name="editdeck_title">Редагувати колоду</string>
+    <string name="field_deck_name_placeholder_enter">Введіть назву колоди</string>
+    <string name="editdeck_meta_created_by">СТВОРЕНО</string>
+    <string name="editdeck_meta_created">ДАТА СТВОРЕННЯ</string>
+    <string name="editdeck_created_recently">Нещодавно</string>
+    <string name="editdeck_add_card_section">ДОДАТИ НОВУ КАРТКУ З</string>
+    <string name="editdeck_delete_button">🗑️ Видалити колоду</string>
+    <string name="editdeck_delete_dialog_title">Видалити колоду?</string>
+    <string name="editdeck_delete_dialog_message">Колоду та всі її слова буде видалено назавжди. Це не можна скасувати.</string>
+    <string name="editdeck_reset_button">Очистити прогрес</string>
+    <string name="editdeck_reset_dialog_title">Очистити прогрес?</string>
+    <string name="editdeck_reset_dialog_message">Усі слова колоди знову стануть новими, і ви почнете її з нуля. Статистику та серію буде збережено.</string>
+
+    <!-- Study / flashcards -->
+    <plurals name="study_cards_left">
+        <item quantity="one">Залишилася %1$d картка для вивчення</item>
+        <item quantity="few">Залишилося %1$d картки для вивчення</item>
+        <item quantity="many">Залишилося %1$d карток для вивчення</item>
+        <item quantity="other">Залишилося %1$d картки для вивчення</item>
+    </plurals>
+    <string name="study_hint_rate">Проведіть карткою або натисніть кнопку, щоб оцінити</string>
+    <string name="study_hint_tap_more">Торкніться, щоб побачити більше</string>
+    <string name="study_hint_tap_reveal">Торкніться картки або прихованої частини, щоб відкрити</string>
+    <string name="study_stub_tap_to_reveal">Торкніться, щоб відкрити</string>
+    <string name="study_speak_word">Прослухати вимову</string>
+    <string name="button_rating_again">Ще раз</string>
+    <string name="button_rating_good">Добре</string>
+    <string name="button_rating_easy">Легко</string>
+    <string name="study_card_progress_format">%1$d із %2$d на сьогодні</string>
+    <string name="study_goal_reached_title">Денну ціль досягнуто!</string>
+    <plurals name="study_goal_reached_count">
+        <item quantity="one">%1$d картку вивчено сьогодні</item>
+        <item quantity="few">%1$d картки вивчено сьогодні</item>
+        <item quantity="many">%1$d карток вивчено сьогодні</item>
+        <item quantity="other">%1$d карток вивчено сьогодні</item>
+    </plurals>
+    <string name="study_goal_reached_keep_going">Продовжуйте для бонусного раунду 🚀</string>
+    <string name="study_completion_title">Чудова робота!</string>
+    <plurals name="study_completion_reviewed_count">
+        <item quantity="one">Ви повторили %1$d картку</item>
+        <item quantity="few">Ви повторили %1$d картки</item>
+        <item quantity="many">Ви повторили %1$d карток</item>
+        <item quantity="other">Ви повторили %1$d картки</item>
+    </plurals>
+    <plurals name="study_completion_awaiting_new_day">
+        <item quantity="one">%1$d слово стане вивченим після ще одного «Легко» іншого дня</item>
+        <item quantity="few">%1$d слова стануть вивченими після ще одного «Легко» іншого дня</item>
+        <item quantity="many">%1$d слів стануть вивченими після ще одного «Легко» іншого дня</item>
+        <item quantity="other">%1$d слова стануть вивченими після ще одного «Легко» іншого дня</item>
+    </plurals>
+    <string name="button_done">Готово</string>
+    <string name="study_remaining_title">Майже все!</string>
+    <plurals name="study_remaining_message">
+        <item quantity="one">Ще %1$d слово потребує повторення. Продовжити зі словами, що залишилися?</item>
+        <item quantity="few">Ще %1$d слова потребують повторення. Продовжити зі словами, що залишилися?</item>
+        <item quantity="many">Ще %1$d слів потребують повторення. Продовжити зі словами, що залишилися?</item>
+        <item quantity="other">Ще %1$d слова потребують повторення. Продовжити зі словами, що залишилися?</item>
+    </plurals>
+    <string name="study_remaining_continue">Продовжити навчання</string>
+    <string name="study_stage_cards_done_title">Етап карток пройдено!</string>
+    <string name="study_stage_cards_done_message">Вітаємо! Тепер надрукуйте кожне слово, щоб завершити вивчення.</string>
+    <string name="study_stage_cards_done_continue">Почати письмо</string>
+    <string name="swipe_hint_again_format">←  %1$s</string>
+    <string name="swipe_hint_easy_format">%1$s  →</string>
+    <string name="swipe_hint_good_format">↑  %1$s</string>
+
+    <!-- Statistics -->
+    <string name="statistics_title">Статистика</string>
+    <string name="stats_words_learned_label">вивчено слів</string>
+    <string name="stats_today_progress_title">Прогрес за сьогодні</string>
+    <plurals name="stats_cards_reviewed">
+        <item quantity="one">%1$d картка повторена</item>
+        <item quantity="few">%1$d картки повторено</item>
+        <item quantity="many">%1$d карток повторено</item>
+        <item quantity="other">%1$d картки повторено</item>
+    </plurals>
+    <string name="stats_goal_format">Ціль: %1$d</string>
+    <string name="stats_deck_mastery_title">Опанування колод</string>
+    <string name="stats_show_more">Показати більше</string>
+    <string name="stats_show_less">Показати менше</string>
+    <string name="period_week">Тиждень</string>
+    <string name="period_month">Місяць</string>
+    <string name="period_3months">3 місяці</string>
+    <string name="period_year">Рік</string>
+    <string name="stats_cards_reviewed_title">Повторені картки</string>
+    <string name="stats_retention_format">%1$d% утримання</string>
+    <string name="stats_month_year_format">%1$s %2$d</string>
+    <string name="stats_streak_freezes_format">❄️ Заморозок: %1$d</string>
+    <plurals name="stats_active_days">
+        <item quantity="one">%1$d активний день</item>
+        <item quantity="few">%1$d активні дні</item>
+        <item quantity="many">%1$d активних днів</item>
+        <item quantity="other">%1$d активні дні</item>
+    </plurals>
+
+    <!-- Single-letter weekday abbreviations (понеділок..неділя) -->
+    <string name="day_letter_monday">П</string>
+    <string name="day_letter_tuesday">В</string>
+    <string name="day_letter_wednesday">С</string>
+    <string name="day_letter_thursday">Ч</string>
+    <string name="day_letter_friday">П</string>
+    <string name="day_letter_saturday">С</string>
+    <string name="day_letter_sunday">Н</string>
+
+    <!-- Single-letter month abbreviations (січень..грудень) -->
+    <string name="month_letter_january">С</string>
+    <string name="month_letter_february">Л</string>
+    <string name="month_letter_march">Б</string>
+    <string name="month_letter_april">К</string>
+    <string name="month_letter_may">Т</string>
+    <string name="month_letter_june">Ч</string>
+    <string name="month_letter_july">Л</string>
+    <string name="month_letter_august">С</string>
+    <string name="month_letter_september">В</string>
+    <string name="month_letter_october">Ж</string>
+    <string name="month_letter_november">Л</string>
+    <string name="month_letter_december">Г</string>
+
+    <!-- Full month names -->
+    <string name="month_full_january">Січень</string>
+    <string name="month_full_february">Лютий</string>
+    <string name="month_full_march">Березень</string>
+    <string name="month_full_april">Квітень</string>
+    <string name="month_full_may">Травень</string>
+    <string name="month_full_june">Червень</string>
+    <string name="month_full_july">Липень</string>
+    <string name="month_full_august">Серпень</string>
+    <string name="month_full_september">Вересень</string>
+    <string name="month_full_october">Жовтень</string>
+    <string name="month_full_november">Листопад</string>
+    <string name="month_full_december">Грудень</string>
+
+    <!-- Sign-in methods -->
+    <string name="sign_in_method_email">Ел. пошта</string>
+    <string name="sign_in_method_apple">Apple</string>
+    <string name="sign_in_method_google">Google</string>
+    <string name="sign_in_method_guest">Гість</string>
+
+    <!-- Card front display setting -->
+
+    <!-- Profile -->
+    <string name="profile_title">Профіль</string>
+    <string name="profile_signed_in_format">Вхід через %1$s</string>
+    <string name="profile_guest_prompt">Увійдіть, щоб зберегти свій прогрес</string>
+    <string name="profile_my_level_label">Мій рівень</string>
+    <string name="profile_level_value_format">%1$s · %2$s</string>
+    <string name="menu_settings">Налаштування</string>
+    <string name="menu_usage_guide">Посібник користувача</string>
+    <string name="menu_get_help">Отримати допомогу</string>
+    <string name="menu_privacy">Конфіденційність</string>
+    <string name="menu_about">Про застосунок</string>
+    <string name="menu_export_data">Експортувати дані</string>
+    <string name="menu_sign_out">Вийти</string>
+    <string name="sign_out_dialog_title">Вийти?</string>
+    <string name="sign_out_dialog_message">Щоб знову отримати доступ до облікового запису, потрібно буде увійти ще раз.</string>
+
+    <!-- Delete account -->
+    <string name="menu_delete_account">Видалити акаунт</string>
+    <string name="delete_account_title">Видалити акаунт</string>
+    <string name="delete_account_warning_title">Це не можна скасувати</string>
+    <string name="delete_account_warning_body">Видалення акаунта назавжди прибирає:</string>
+    <string name="delete_account_bullet_account">Ваш акаунт Nomi та дані для входу</string>
+    <string name="delete_account_bullet_content">Усі колоди, слова та прогрес навчання</string>
+    <string name="delete_account_bullet_stats">Серію днів, статистику та нагадування</string>
+    <string name="delete_account_reauth_password">Введіть пароль, щоб підтвердити, що це ви.</string>
+    <string name="delete_account_reauth_provider">Щоб підтвердити, що це ви, потрібно буде увійти ще раз.</string>
+    <string name="delete_account_guest_note">Ви користуєтесь Nomi як гість. Це видалить гостьовий акаунт і все, що збережено на цьому пристрої.</string>
+    <string name="delete_account_button">Видалити мій акаунт</string>
+    <string name="delete_account_button_loading">Видаляємо…</string>
+    <string name="delete_account_dialog_title">Видалити акаунт?</string>
+    <string name="delete_account_dialog_message">Ваш акаунт і всі дані навчання буде видалено назавжди. Це не можна скасувати.</string>
+    <string name="delete_account_error_password_required">Введіть пароль, щоб продовжити.</string>
+    <string name="delete_account_error_wrong_password">Неправильний пароль. Спробуйте ще раз.</string>
+    <string name="delete_account_error_wrong_account">Це інший акаунт. Увійдіть у той, який хочете видалити.</string>
+
+    <!-- Settings -->
+    <string name="settings_section_general">ЗАГАЛЬНЕ</string>
+    <string name="settings_language_label">Мова</string>
+    <string name="settings_app_language_label">Мова застосунку</string>
+    <string name="settings_learning_mode_label">Режим навчання</string>
+    <string name="learning_mode_simple">Базовий</string>
+    <string name="learning_mode_hard">Преміум</string>
+    <string name="learning_mode_simple_hint">Вивчайте кожне слово за картками в обох напрямках</string>
+    <string name="learning_mode_hard_hint">Картки в обох напрямках, потім надрукуйте кожне слово</string>
+    <string name="settings_daily_target_label">Денна ціль</string>
+    <string name="settings_cards_per_day_label">Карток на день</string>
+    <string name="settings_theme_label">Тема</string>
+    <string name="settings_section_notifications">НАГАДУВАННЯ</string>
+    <string name="settings_reminders_enabled_label">Нагадування</string>
+    <string name="settings_auto_reminders_label">Автоматичні нагадування</string>
+    <string name="settings_reminder_time_label">Час нагадування</string>
+    <string name="settings_notifications_disabled_hint">Сповіщення вимкнено в налаштуваннях системи</string>
+    <string name="settings_section_data">ДАНІ</string>
+    <string name="settings_reset_progress_label">Очистити весь прогрес</string>
+    <string name="settings_reset_progress_hint">Статистику та серію буде збережено</string>
+    <string name="settings_reset_progress_dialog_title">Очистити весь прогрес?</string>
+    <string name="settings_reset_progress_dialog_message">Усі слова в усіх колодах знову стануть новими, і ви почнете з нуля. Статистику та серію буде збережено.</string>
+    <string name="settings_reset_progress_done">Прогрес очищено</string>
+
+    <!-- Reminder notifications -->
+    <string name="notification_reminder_title">Час повторити слова</string>
+    <string name="notification_reminder_body">Денну ціль ще не досягнуто — вистачить кількох хвилин.</string>
+    <string name="notification_streak_risk_title">🔥 Стрік %1$d дн. під загрозою</string>
+    <string name="notification_streak_risk_body">Повтори кілька карток сьогодні — 5 хвилин достатньо.</string>
+    <plurals name="notification_streak_risk_body_due">
+        <item quantity="one">%1$d картка чекає — 5 хвилин, і стрік врятовано.</item>
+        <item quantity="few">%1$d картки чекають — 5 хвилин, і стрік врятовано.</item>
+        <item quantity="many">%1$d карток чекають — 5 хвилин, і стрік врятовано.</item>
+        <item quantity="other">%1$d картки чекають — 5 хвилин, і стрік врятовано.</item>
+    </plurals>
+    <plurals name="notification_due_cards_body">
+        <item quantity="one">Залишилася %1$d картка до денної цілі — це займе хвилину.</item>
+        <item quantity="few">Залишилося %1$d картки до денної цілі — приблизно 5 хвилин.</item>
+        <item quantity="many">Залишилося %1$d карток до денної цілі — приблизно 5 хвилин.</item>
+        <item quantity="other">Залишилося %1$d картки до денної цілі — приблизно 5 хвилин.</item>
+    </plurals>
+
+    <!-- User guide -->
+    <string name="userguide_title">Як користуватися застосунком</string>
+    <string name="userguide_subtitle">Чотири кроки, кілька хвилин на день — ось і весь цикл.</string>
+    <string name="userguide_step1_title">Створіть колоду</string>
+    <string name="userguide_step1_desc">Почніть з порожньої, з фото, посилання на YouTube, або дозвольте ШІ створити колоду за темою.</string>
+    <string name="userguide_step2_title">Додайте картки</string>
+    <string name="userguide_step2_desc">Кожна картка містить слово, переклад, опис за бажанням, зображення та нотатки.</string>
+    <string name="userguide_step3_title">Навчайтеся щодня</string>
+    <string name="userguide_step3_desc">Торкніться картки, щоб перевернути її, або проведіть пальцем: вгору — Добре, праворуч — Легко, ліворуч — Ще раз.</string>
+    <string name="userguide_step4_title">Оцінюйте чесно</string>
+    <string name="userguide_step4_desc">Ваша оцінка визначає, коли картка повернеться. Складніші слова повертаються швидше.</string>
+    <string name="userguide_tip">Кілька хвилин щодня кращі за години зубріння — серія тримає вас чесними.</string>
+    <string name="error_network">Немає підключення до інтернету</string>
+    <string name="error_generic">Щось пішло не так. Спробуйте ще раз.</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Конфіденційність</string>
+    <string name="privacy_subtitle">Як Nomi обробляє ваші дані — простими словами.</string>
+    <string name="privacy_section1_title">Що ми збираємо</string>
+    <string name="privacy_section1_desc">Електронну пошту вашого облікового запису, створені вами колоди й картки та ваш прогрес навчання. Також ми збираємо анонімну статистику використання — які екрани та функції ви відкриваєте — щоб розуміти, що покращувати. Нічого більше: жодної історії переглядів, жодних контактів і ніколи — вмісту ваших карток.</string>
+    <string name="privacy_section2_title">Як ми це використовуємо</string>
+    <string name="privacy_section2_desc">Лише для синхронізації карток між пристроями, планування повторень і розуміння, які функції варто розвивати далі. Ми ніколи не продаємо ваші дані й не передаємо їх для реклами.</string>
+    <string name="privacy_section3_title">Контент, згенерований ШІ</string>
+    <string name="privacy_section3_desc">Коли ви генеруєте колоду за допомогою ШІ, введена вами тема надсилається нашому постачальнику ШІ для створення карток. Вона не пов’язана з вашою особою.</string>
+    <string name="privacy_section4_title">Ваш контроль</string>
+    <string name="privacy_section4_desc">Вийдіть, щоб зберегти все на цьому пристрої, або відкрийте Профіль → Видалити акаунт, щоб прибрати обліковий запис і стерти всі колоди, слова та статистику, збережені тут. Видалення відбувається негайно й безповоротно.</string>
+    <string name="privacy_section5_title">Контакти</string>
+    <string name="privacy_section5_desc">Питання щодо конфіденційності? Напишіть нам на it.is.volo@gmail.com.</string>
+    <string name="privacy_footer">Ми збираємо мінімум даних, потрібний, щоб допомогти вам навчатися.</string>
+    <string name="study_stage_cards">Картки</string>
+    <string name="study_stage_typing">Письмо</string>
+    <string name="study_practice_extra">Додаткова практика</string>
+    <string name="study_practice_quiz">Квіз</string>
+    <string name="study_practice_cards">Картки</string>
+    <string name="study_practice_typing">Письмо</string>
+    <string name="study_learning_path">Шлях навчання</string>
+    <string name="study_overall_progress">Загальний прогрес</string>
+    <string name="study_stage_progress_format">%1$d/%2$d</string>
+    <string name="study_practice_button">Практика</string>
+    <string name="study_practice_subtitle">Не впливає на прогрес навчання</string>
+    <plurals name="study_practice_answered">
+        <item quantity="one">%1$d відповідь</item>
+        <item quantity="few">%1$d відповіді</item>
+        <item quantity="many">%1$d відповідей</item>
+        <item quantity="other">%1$d відповіді</item>
+    </plurals>
+    <string name="study_practice_quiz_hint">Обери правильну відповідь із чотирьох</string>
+    <string name="study_practice_cards_hint">Гортай картки у своєму темпі</string>
+    <string name="study_practice_typing_hint">Напиши слово за його перекладом</string>
+    <string name="quiz_choose_translation">Вибери переклад</string>
+    <string name="quiz_choose_word">Вибери слово</string>
+    <string name="typing_type_translation">Введи переклад</string>
+    <string name="typing_type_word">Введи слово</string>
+    <string name="typing_placeholder">Твоя відповідь</string>
+    <string name="button_check">Перевірити</string>
+    <string name="button_skip">Пропустити</string>
+    <string name="quiz_correct_label">Правильно!</string>
+    <string name="quiz_wrong_format">Правильна відповідь: %1$s</string>
+    <string name="widget_due_today">на сьогодні</string>
+    <!-- About dialog -->
+    <string name="about_version_label">Версія</string>
+    <string name="about_copy_hint">Торкніться або утримуйте значення, щоб скопіювати</string>
+    <string name="about_copied">Скопійовано</string>
+    <string name="about_copyright">© 2026 Zakharov Volodymyr</string>
+
+</resources>

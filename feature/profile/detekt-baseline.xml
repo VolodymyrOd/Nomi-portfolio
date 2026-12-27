@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ArgumentListWrapping:ProfileScreen.kt:(Res.string.dialog_title_native_language)</ID>
+    <ID>BinaryExpressionWrapping:ProfileScreen.kt:target == ProfileLanguageTarget.Native</ID>
+    <ID>Indentation:SettingsScreen.kt: </ID>
+    <ID>Indentation:UserGuideScreen.kt: </ID>
+    <ID>MaxLineLength:ProfileScreen.kt:title</ID>
+    <ID>MaximumLineLength:ProfileScreen.kt:(</ID>
+    <ID>MultiLineIfElse:ProfileScreen.kt:stringResource( Res.string.dialog_title_learning_language )</ID>
+    <ID>MultiLineIfElse:ProfileScreen.kt:stringResource(Res.string.dialog_title_native_language)</ID>
+    <ID>NoUnusedImports:UserGuideScreen.kt:com.nomi.app.feature.profile.ui.UserGuideScreen.kt</ID>
+    <ID>NoWildcardImports:PrivacyScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>NoWildcardImports:UserGuideScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>WildcardImport:PrivacyScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>WildcardImport:UserGuideScreen.kt:import androidx.compose.foundation.layout.*</ID>
+  </CurrentIssues>
+</SmellBaseline>

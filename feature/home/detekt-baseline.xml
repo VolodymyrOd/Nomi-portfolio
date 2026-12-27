@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>BlankLineBetweenWhenConditions:HomeComponents.kt:when { showStudy -&gt; { Spacer(modifier = Modifier.width(12.dp)) DeckStudyButton(count = deck.cardsToReview, onClick = onStudyClick!!) } showAdd -&gt; { Spacer(modifier = Modifier.width(12.dp)) AddCardsButton(onClick = onAddCardsClick!!) } deck.isCompleted -&gt; { Spacer(modifier = Modifier.width(12.dp)) CompletedBadge() } }</ID>
+    <ID>NoEmptyFirstLineInMethodBlock:HomeScreen.kt: </ID>
+    <ID>NoUnusedImports:HomeComponents.kt:com.nomi.app.feature.deck.ui.home.HomeComponents.kt</ID>
+    <ID>NoUnusedImports:HomeScreen.kt:com.nomi.app.feature.deck.ui.home.HomeScreen.kt</ID>
+    <ID>StatementWrapping:HomeComponents.kt:;</ID>
+    <ID>StatementWrapping:HomeComponents.kt:scaleX = scale; scaleY = scale</ID>
+    <ID>StatementWrapping:HomeScreen.kt:;</ID>
+    <ID>StatementWrapping:HomeScreen.kt:scaleX = scale; scaleY = scale</ID>
+  </CurrentIssues>
+</SmellBaseline>

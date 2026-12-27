@@ -1,0 +1,41 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>BlankLineBetweenWhenConditions:AnalyticsValues.kt:when (this) { DeckCreationMethod.Manual -&gt; "manual" DeckCreationMethod.Photo -&gt; "photo" DeckCreationMethod.Text -&gt; "text" // Present in the enum but never offered by DeckCreationListScreen; seeing this value in // reports means a screen started exposing it, not that learners found a hidden feature. DeckCreationMethod.File -&gt; "file" DeckCreationMethod.Url -&gt; "url" DeckCreationMethod.YouTube -&gt; "youtube" DeckCreationMethod.Pdf -&gt; "pdf" DeckCreationMethod.AI -&gt; "ai" }</ID>
+    <ID>Kdoc:AnalyticsExt.kt:/** * Typed front door to [AnalyticsService]. Call sites use these helpers and never assemble a * parameter map by hand, so an event's shape is defined in exactly one place and the compiler — * not a GA4 report weeks later — catches a missing or misnamed parameter. * * The helpers deliberately take domain types ([DeckCreationMethod], [LearningMode], …) and do the * string conversion themselves via `AnalyticsValues.kt`. */</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$10</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$100</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$10_000</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$11</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$12</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$14</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$16</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$17</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$1_000</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$20</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$200</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$20_000</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$24</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$25</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$3</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$30</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$40</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$49</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$5</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$50</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$5_000</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$6</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$60</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$7</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$74</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$75</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$8</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$80</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$89</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$9</ID>
+    <ID>MagicNumber:AnalyticsBuckets.kt:AnalyticsBuckets$90</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:AnalyticsEvents.kt:AnalyticsEvents$/** * The store review sheet was requested. There is no matching "accepted" event: neither Play * In-App Review nor StoreKit reports whether the sheet appeared or what the learner did. */</ID>
+    <ID>TooManyFunctions:AnalyticsExt.kt:com.nomi.app.core.analytics.AnalyticsExt.kt</ID>
+  </CurrentIssues>
+</SmellBaseline>

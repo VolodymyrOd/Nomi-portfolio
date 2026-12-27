@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>BlankLineBetweenWhenConditions:FirebaseAuthProvider.kt:FirebaseAuthProvider$when { EmailAuthProvider.PROVIDER_ID in providers &amp;&amp; !password.isNullOrBlank() &amp;&amp; email != null -&gt; EmailAuthProvider.getCredential(email, password) GoogleAuthProvider.PROVIDER_ID in providers -&gt; fetchGoogleCredential() EmailAuthProvider.PROVIDER_ID in providers -&gt; throw IllegalStateException(NomiAuthErrors.REQUIRES_PASSWORD) else -&gt; throw UnsupportedOperationException("Can't re-authenticate provider: $providers") }</ID>
+    <ID>BlankLineBetweenWhenConditions:FirebaseAuthProvider.kt:FirebaseAuthProvider$when { e is NoGoogleAccountException -&gt; e e is FirebaseAuthInvalidCredentialsException -&gt; IllegalStateException(NomiAuthErrors.WRONG_PASSWORD) e is FirebaseAuthInvalidUserException &amp;&amp; e.errorCode == "ERROR_USER_MISMATCH" -&gt; IllegalStateException(NomiAuthErrors.WRONG_ACCOUNT) e is FirebaseAuthRecentLoginRequiredException -&gt; IllegalStateException(NomiAuthErrors.WRONG_ACCOUNT) else -&gt; e }</ID>
+    <ID>MaxLineLength:FirebaseAuthProvider.kt:FirebaseAuthProvider$override</ID>
+    <ID>MaximumLineLength:FirebaseAuthProvider.kt:FirebaseAuthProvider${</ID>
+    <ID>MayBeConstant:AuthProvider.kt:NomiAuthErrors$/** * The account can only be re-authenticated with a password and none was supplied. * * A backstop rather than the usual path: the delete screen already reveals the field from * `AuthUser.providerId`. But that id is only the first non-synthetic provider, so an account * created with email and later linked to Google reports `google.com` while the platform still * needs the password — this lets it ask mid-flow. */ val REQUIRES_PASSWORD: String = "auth_requires_password"</ID>
+    <ID>MayBeConstant:AuthProvider.kt:NomiAuthErrors$/** Re-authentication succeeded, but against a different account than the one being deleted. */ val WRONG_ACCOUNT: String = "auth_wrong_account"</ID>
+    <ID>MayBeConstant:AuthProvider.kt:NomiAuthErrors$/** The supplied password was rejected. */ val WRONG_PASSWORD: String = "auth_wrong_password"</ID>
+    <ID>MayBeConstant:AuthProvider.kt:NomiAuthErrors$/** The user dismissed the sign-in sheet. Not a failure: no message, no analytics event. */ val CANCELLED: String = "auth_cancelled"</ID>
+    <ID>SwallowedException:FirebaseAuthProvider.kt:FirebaseAuthProvider$e: GetCredentialCancellationException</ID>
+    <ID>ThrowsCount:FirebaseAuthProvider.kt:FirebaseAuthProvider$private suspend fun fetchGoogleCredential: AuthCredential</ID>
+    <ID>TooGenericExceptionCaught:FirebaseAuthProvider.kt:FirebaseAuthProvider$e: Exception</ID>
+    <ID>TooManyFunctions:AuthProvider.kt:AuthProvider</ID>
+    <ID>TooManyFunctions:FirebaseAuthProvider.kt:FirebaseAuthProvider : AuthProvider</ID>
+  </CurrentIssues>
+</SmellBaseline>

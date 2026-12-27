@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  secrets:
+    name: Secret scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # Backend config is kept out of the repository on purpose (docs/building.md); this keeps it out.
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  android:
+    name: Lint, unit tests, Android build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Static analysis
+        run: ./gradlew detekt
+
+      - name: Unit tests + coverage
+        run: ./gradlew testAndroidHostTest koverXmlReport
+
+      # The repository carries no Firebase config, so CI builds what a fresh clone can: the demo
+      # flavor, debug and minified release.
+      - name: Assemble demo APKs
+        run: ./gradlew :androidApp:assembleDemoDebug :androidApp:assembleDemoRelease
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-reports
+          path: |
+            **/build/reports/detekt/
+            **/build/reports/kover/
+            **/build/reports/tests/
+          if-no-files-found: ignore
+
+  ios:
+    name: iOS shared tests
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Kotlin/Native tests on the iOS simulator
+        run: ./gradlew iosSimulatorArm64Test

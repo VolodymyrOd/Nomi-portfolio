@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>BlankLineBetweenWhenConditions:AppNavigation.kt:AppNavigation$when { stack.size &gt; 1 -&gt; stack.removeAt(stack.lastIndex) // At a tab's root: leave the tab and fall back to the previously shown one. // Its stack (still at root) is reset on the next visit via switchTab. activeTabs.size &gt; 1 -&gt; activeTabs = activeTabs.dropLast(1) // else: root of the last live tab. NavDisplay only intercepts back while the // flattened stack has &gt;1 entry, so this branch is unreachable from the system // back gesture — reaching it via an in-app back button is a no-op. }</ID>
+    <ID>FinalNewline:Platform.android.kt:com.nomi.app.Platform.android.kt</ID>
+    <ID>FinalNewline:Platform.ios.kt:com.nomi.app.Platform.ios.kt</ID>
+    <ID>FinalNewline:Platform.kt:com.nomi.app.Platform.kt</ID>
+    <ID>FunctionNaming:MainViewController.kt:fun MainViewController: UIViewController</ID>
+    <ID>MatchingDeclarationName:Platform.android.kt:AndroidPlatform : Platform</ID>
+    <ID>MatchingDeclarationName:Platform.ios.kt:IOSPlatform : Platform</ID>
+    <ID>MultiLineIfElse:App.kt:Modifier</ID>
+    <ID>MultiLineIfElse:NomiBottomNav.kt:NomiColors.NavActive</ID>
+    <ID>MultiLineIfElse:NomiBottomNav.kt:NomiColors.NavInactive.copy(alpha = 0.5f)</ID>
+    <ID>NewLineAtEndOfFile:Platform.android.kt:com.nomi.app.Platform.android.kt</ID>
+    <ID>NewLineAtEndOfFile:Platform.ios.kt:com.nomi.app.Platform.ios.kt</ID>
+    <ID>NewLineAtEndOfFile:Platform.kt:com.nomi.app.Platform.kt</ID>
+    <ID>NoWildcardImports:App.kt:import androidx.compose.runtime.*</ID>
+    <ID>SpacingAroundColon:Platform.ios.kt:IOSPlatform$:</ID>
+    <ID>WildcardImport:App.kt:import androidx.compose.runtime.*</ID>
+    <ID>Wrapping:App.kt:(</ID>
+  </CurrentIssues>
+</SmellBaseline>

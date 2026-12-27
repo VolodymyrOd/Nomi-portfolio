@@ -1,0 +1,564 @@
+<!-- Note: Please avoid using backslashes (\) before apostrophes/single quotes. -->
+<resources>
+    <!-- App identity (brand name intentionally not translated; base-only, falls back automatically) -->
+    <string name="app_name">Nomi</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Learn words that stick.</string>
+    <string name="splash_footer">spaced repetition · v%1$s</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Set up your profile</string>
+    <string name="onboarding_subtitle">You can change everything later in Profile.</string>
+    <string name="onboarding_step_appearance">APPEARANCE</string>
+    <string name="onboarding_step_learning">I'M LEARNING</string>
+    <string name="onboarding_step_native">I SPEAK</string>
+    <string name="onboarding_step_level">MY LEVEL</string>
+    <string name="onboarding_theme_light">Light</string>
+    <string name="onboarding_theme_dark">Dark</string>
+    <string name="onboarding_theme_system">System</string>
+    <string name="onboarding_search_learning_placeholder">🔍  Search languages...</string>
+    <string name="onboarding_search_native_placeholder">🔍  Search your language...</string>
+    <string name="onboarding_level_hint">Not sure? Pick an approximate level — you can change it anytime.</string>
+    <string name="hint_languages_must_differ">Your native language and the one you're learning must be different.</string>
+    <string name="onboarding_select_languages_cta">Complete all info to continue</string>
+    <string name="onboarding_step_interests">MY INTERESTS</string>
+    <string name="onboarding_interests_hint">Pick topics you love — we'll use them to generate your next decks.</string>
+    <string name="interest_travel">Travel</string>
+    <string name="interest_food">Food &amp; Cooking</string>
+    <string name="interest_sports">Sports</string>
+    <string name="interest_music">Music</string>
+    <string name="interest_movies">Movies &amp; TV</string>
+    <string name="interest_technology">Technology</string>
+    <string name="interest_business">Business &amp; Work</string>
+    <string name="interest_health">Health &amp; Fitness</string>
+    <string name="interest_nature">Nature &amp; Animals</string>
+    <string name="interest_art">Art &amp; Culture</string>
+
+    <!-- Language proficiency levels (CEFR) -->
+    <string name="level_a1">Beginner</string>
+    <string name="level_a2">Elementary</string>
+    <string name="level_b1">Intermediate</string>
+    <string name="level_b2">Upper</string>
+    <string name="level_c1">Advanced</string>
+    <string name="level_c2">Mastery</string>
+
+    <!-- Sign in -->
+    <string name="welcome_title">Welcome back</string>
+    <string name="signin_subtitle">Sign in to sync your decks and streak.</string>
+    <string name="field_email_label">Email</string>
+    <string name="field_email_placeholder">app@nomi.com</string>
+    <string name="field_password_label">Password</string>
+    <string name="signin_forgot_password">Forgot password?</string>
+    <string name="signin_button_loading">Signing in…</string>
+    <string name="button_create_account">Create account</string>
+    <string name="button_sign_in">Sign in</string>
+    <string name="common_or">OR</string>
+    <string name="signin_continue_with_apple">Continue with Apple</string>
+    <string name="signin_continue_with_google">Continue with Google</string>
+    <string name="signin_footer_have_account">Already have an account? </string>
+    <string name="signin_footer_new_here">New here? </string>
+    <string name="signin_skip_guest">Skip — continue as guest</string>
+
+    <string name="button_continue">Continue</string>
+    <string name="button_save">Save</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="error_network">No internet connection</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="button_study">Study</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_statistics">Statistics</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home -->
+    <string name="home_title">Ready to review?</string>
+    <string name="home_your_decks">Your decks</string>
+    <string name="home_new_deck">New deck</string>
+    <string name="home_hero_greeting">Good to see you 👋</string>
+    <string name="home_cards_waiting">cards waiting</string>
+    <string name="home_all_caught_up">All caught up 🎉</string>
+    <string name="home_start_studying">Start studying</string>
+    <string name="home_today">Today</string>
+    <string name="home_add_cards">Add cards</string>
+    <string name="home_empty_title">No decks yet</string>
+    <string name="home_empty_message">Create your first deck and Nomi will turn it into cards you can study every day.</string>
+    <string name="home_empty_cta">Create your first deck</string>
+    <string name="home_archived_decks">Archived</string>
+    <string name="home_archive_dialog_title">Archive deck?</string>
+    <string name="home_archive_dialog_message">“%1$s” will move to your archived decks. You can restore it anytime.</string>
+    <string name="home_archive_dialog_confirm">Archive</string>
+    <string name="home_archive_dialog_cancel">Cancel</string>
+    <string name="study_deck_archived_toast">“%1$s” archived 🎉</string>
+    <string name="home_greeting_format">%1$s %2$s</string>
+
+    <!-- Days of week (lowercase used for greeting composition) -->
+    <string name="day_monday">Monday</string>
+    <string name="day_tuesday">Tuesday</string>
+    <string name="day_wednesday">Wednesday</string>
+    <string name="day_thursday">Thursday</string>
+    <string name="day_friday">Friday</string>
+    <string name="day_saturday">Saturday</string>
+    <string name="day_sunday">Sunday</string>
+
+    <!-- Parts of day -->
+    <string name="part_morning">morning</string>
+    <string name="part_afternoon">afternoon</string>
+    <string name="part_evening">evening</string>
+    <string name="part_night">night</string>
+
+    <plurals name="home_cards_count">
+        <item quantity="one">%1$d word</item>
+        <item quantity="other">%1$d words</item>
+    </plurals>
+
+    <string name="deck_completed_badge">Done ✓</string>
+    <string name="home_streak_label">day streak</string>
+    <string name="home_today_label">today</string>
+    <string name="deck_summary_format">%1$s · %2$d%</string>
+
+    <!-- Deck source types -->
+    <string name="deck_source_level_preset">Level preset</string>
+    <string name="deck_source_photo_import">Photo import</string>
+    <string name="deck_source_text_import">Text import</string>
+    <string name="deck_source_ai_generated">AI generated</string>
+    <string name="deck_source_manual">Manual</string>
+    <string name="deck_source_youtube">YouTube</string>
+    <string name="deck_source_file_import">File import</string>
+    <string name="deck_source_url_import">Web page</string>
+    <string name="deck_source_pdf_import">PDF</string>
+
+    <!-- Create deck -->
+    <string name="create_deck_title">Create deck</string>
+    <string name="field_deck_name_label">Deck name</string>
+    <string name="field_deck_name_placeholder">e.g. Restaurant conversations</string>
+    <string name="create_deck_section_languages">LANGUAGES</string>
+    <string name="create_deck_section_difficulty">DIFFICULTY LEVEL</string>
+    <string name="create_deck_level_override_hint">from Profile · override here</string>
+    <string name="create_deck_section_word_count">NUMBER OF WORDS</string>
+    <string name="create_deck_generating_ai">Generating your deck…</string>
+    <string name="create_deck_section_file">FILE</string>
+    <string name="field_youtube_url_label">YouTube URL</string>
+    <string name="field_youtube_url_placeholder">https://youtube.com/watch?v=...</string>
+    <string name="create_deck_section_photo">PHOTO</string>
+    <string name="create_deck_scanning_photo">Scanning photo for words…</string>
+    <string name="create_deck_section_text">TEXT</string>
+    <string name="create_deck_text_placeholder">Paste or type your text here…</string>
+    <string name="create_deck_processing_text">Extracting words from text…</string>
+    <string name="create_deck_skip_learned_deleted">Skip learned &amp; deleted words</string>
+    <string name="create_deck_name_hint">Give your deck a name to continue</string>
+    <string name="button_generating">Generating…</string>
+    <string name="button_scanning">Scanning…</string>
+    <string name="create_deck_button_generate">✨ Generate deck</string>
+    <string name="create_deck_button_upload">Upload &amp; create</string>
+    <string name="create_deck_button_scan">Scan &amp; create</string>
+    <string name="create_deck_button_text_create">✨ Create deck</string>
+    <string name="button_import">Import</string>
+    <string name="dialog_title_learning_language">I'm learning</string>
+    <string name="dialog_title_native_language">I speak</string>
+    <string name="button_change">Change</string>
+    <string name="create_deck_file_tap_browse">Tap to browse</string>
+    <string name="create_deck_file_types_hint">PDF, DOCX or TXT · up to 20MB</string>
+    <string name="create_deck_button_take_photo">📷 Take photo</string>
+    <string name="create_deck_button_gallery">🖼️ Gallery</string>
+    <string name="create_deck_error_fallback">Couldn't generate the deck. Please try again.</string>
+
+    <!-- Import from URL / YouTube / PDF -->
+    <string name="field_url_label">Page URL</string>
+    <string name="field_url_placeholder">https://example.com/article</string>
+    <string name="create_deck_section_pdf">PDF</string>
+    <string name="create_deck_pdf_tap_browse">Tap to choose a PDF</string>
+    <string name="create_deck_pdf_types_hint">PDF · up to 20MB</string>
+    <string name="create_deck_youtube_captions_hint">Words come from the video's captions, so the video needs to have them.</string>
+    <string name="create_deck_reading_url">Reading the page…</string>
+    <string name="create_deck_reading_youtube">Fetching the transcript…</string>
+    <string name="create_deck_reading_pdf">Reading the PDF…</string>
+    <string name="create_deck_name_optional_hint">Leave the name empty to use the source's title</string>
+    <string name="create_deck_untitled_import">Imported deck</string>
+    <string name="button_importing">Importing…</string>
+    <string name="import_error_invalid_url">That link doesn't look right. Check it and try again.</string>
+    <string name="import_error_invalid_youtube_url">That's not a YouTube video link.</string>
+    <string name="import_error_network">Couldn't reach the site. Check your connection and try again.</string>
+    <string name="import_error_bad_response">The site wouldn't let us read that page. Try another link.</string>
+    <string name="import_error_no_text">There wasn't enough text on that page to build a deck.</string>
+    <string name="import_error_no_transcript">This video has no captions we can read. Try one with subtitles.</string>
+    <string name="import_error_pdf_unreadable">Couldn't read any text from that PDF.</string>
+    <string name="field_language_search_placeholder">Search language...</string>
+    <string name="empty_no_languages_found">No languages found</string>
+
+    <!-- Deck creation method list -->
+    <string name="deck_creation_list_title">New deck from</string>
+    <string name="create_method_photo">Photo</string>
+    <string name="create_method_text">Text</string>
+    <string name="create_method_file">File</string>
+    <string name="create_method_ai">AI</string>
+    <string name="create_method_url">Web page</string>
+    <!-- Short form for the narrow add-cards chips on the deck screen -->
+    <string name="create_method_url_short">Web</string>
+    <string name="create_method_youtube">YouTube</string>
+    <string name="create_method_pdf">PDF</string>
+
+    <!-- Deck detail -->
+    <string name="deck_detail_fallback_title">Deck</string>
+    <string name="deck_detail_level_tag">%1$s → %2$s</string>
+
+    <!-- Add card -->
+    <string name="addcard_title">Add card</string>
+    <!-- Label of the manual entry chip in the deck's "add cards" row. -->
+    <string name="addcard_option_new_card">New</string>
+    <string name="addcard_ai_fill_hint">Type a word and tap ✨ — the AI fills in the rest</string>
+    <string name="addcard_ai_error_empty">The AI returned nothing for this word. Try again.</string>
+    <string name="field_word_label">Word</string>
+    <string name="field_word_placeholder">e.g. seagull</string>
+    <string name="field_transcription_label">Transcription</string>
+    <string name="field_transcription_placeholder">e.g. /ˈsiːɡʌl/</string>
+    <string name="field_translation_label">Translation</string>
+    <string name="field_description_label">Description</string>
+    <string name="addcard_section_picture">PICTURE</string>
+    <string name="button_camera">Camera</string>
+    <string name="button_gallery">Gallery</string>
+    <string name="addcard_validation_word">● word</string>
+    <string name="addcard_validation_extra">● translation / description</string>
+    <string name="addcard_hint_enter_word">Enter the word first</string>
+    <string name="addcard_hint_add_extra">Add a translation, description, or picture</string>
+
+    <!-- These label a fixed English→Ukrainian example pairing not yet wired to the deck's
+         actual language pair; left base-only since translating them would be misleading. -->
+    <string name="addcard_label_end_english">🇬🇧 English</string>
+    <string name="addcard_label_end_ukrainian">🇺🇦 Українська</string>
+    <string name="field_translation_placeholder">e.g. чайка</string>
+    <string name="field_description_placeholder">A short definition in English...</string>
+    <string name="field_example_label">Example sentence</string>
+    <string name="field_example_placeholder">e.g. A seagull flew over the harbor.</string>
+    <string name="deck_detail_updated_format">%1$s · updated %2$s</string>
+    <string name="deck_detail_updated_recently">recently</string>
+    <string name="deck_detail_archived_banner">This deck is archived · view only</string>
+    <string name="deck_detail_section_add_cards">ADD CARDS</string>
+    <string name="generate_cards_title">Add cards</string>
+    <string name="generate_cards_button_generate">✨ Generate cards</string>
+    <string name="generate_cards_button_scan">Scan &amp; add</string>
+    <string name="generate_cards_button_text">✨ Add cards</string>
+
+    <!-- Import result popup -->
+    <string name="import_result_title">Cards added</string>
+    <string name="import_result_none_title">No new words</string>
+    <plurals name="import_result_added">
+        <item quantity="one">%1$d new word added</item>
+        <item quantity="other">%1$d new words added</item>
+    </plurals>
+    <plurals name="import_result_skipped">
+        <item quantity="one">%1$d word skipped — you already have it</item>
+        <item quantity="other">%1$d words skipped — you already have them</item>
+    </plurals>
+    <string name="button_got_it">Got it</string>
+    <string name="deck_detail_words_count_format">WORDS · %1$d</string>
+    <string name="deck_detail_empty_cards">No cards yet. Add your first one above.</string>
+    <string name="button_sort">Sort ▾</string>
+    <string name="deck_detail_mastery_label">Mastery</string>
+    <string name="deck_detail_legend_learned_format">%1$d learned</string>
+    <string name="deck_detail_legend_learning_format">%1$d learning</string>
+    <string name="deck_detail_legend_new_format">%1$d new</string>
+    <string name="button_edit_card">Edit card</string>
+    <string name="deck_detail_study_count_format">Study %1$d</string>
+    <string name="button_delete">Delete</string>
+    <string name="button_reset">Reset</string>
+    <plurals name="deck_detail_removed_count">
+        <item quantity="one">%1$d word removed</item>
+        <item quantity="other">%1$d words removed</item>
+    </plurals>
+    <string name="deck_detail_delete_dialog_title">Delete words?</string>
+    <plurals name="deck_detail_delete_dialog_message">
+        <item quantity="one">Delete %1$d word from this deck?</item>
+        <item quantity="other">Delete %1$d words from this deck?</item>
+    </plurals>
+
+    <!-- Card status -->
+    <string name="card_status_new">New</string>
+    <string name="card_status_learning">Learning</string>
+    <string name="card_status_learned">Learned</string>
+
+    <!-- Sort order -->
+    <string name="deck_detail_sort_title">Sort words</string>
+    <string name="deck_detail_status_dialog_title">Word status</string>
+    <string name="card_sort_default">Recently added</string>
+    <string name="card_sort_alphabetical">Alphabetical (A → Z)</string>
+    <string name="card_sort_alphabetical_desc">Alphabetical (Z → A)</string>
+    <string name="card_sort_status">By status</string>
+
+    <!-- Edit card -->
+    <string name="editcard_title">Edit card</string>
+    <string name="editcard_field_word_label">WORD</string>
+    <string name="field_word_placeholder_enter">Enter word</string>
+    <string name="editcard_field_translation_label">TRANSLATION</string>
+    <string name="field_translation_placeholder_enter">Enter translation</string>
+    <string name="editcard_field_description_label">DESCRIPTION</string>
+    <string name="editcard_description_example_placeholder">A tower with a bright light that guides ships at night.</string>
+    <string name="editcard_field_example_label">EXAMPLE SENTENCE</string>
+    <string name="editcard_photo_placeholder_label">photo</string>
+    <string name="editcard_field_notes_label">NOTES</string>
+    <string name="editcard_notes_placeholder">Seen in the Lisbon travel video.</string>
+    <string name="button_save_changes">Save changes</string>
+
+    <!-- Edit deck -->
+    <string name="editdeck_title">Edit deck</string>
+    <string name="field_deck_name_placeholder_enter">Enter deck name</string>
+    <string name="editdeck_meta_created_by">CREATED BY</string>
+    <string name="editdeck_meta_created">CREATED</string>
+    <string name="editdeck_created_recently">Recently</string>
+    <string name="editdeck_add_card_section">ADD NEW CARD FROM</string>
+    <string name="editdeck_delete_button">🗑️ Delete deck</string>
+    <string name="editdeck_delete_dialog_title">Delete deck?</string>
+    <string name="editdeck_delete_dialog_message">This will permanently delete this deck and all its words. This can't be undone.</string>
+    <string name="editdeck_reset_button">Reset progress</string>
+    <string name="editdeck_reset_dialog_title">Reset progress?</string>
+    <string name="editdeck_reset_dialog_message">Every word in this deck goes back to New and you start it over. Your statistics and streak are kept.</string>
+
+    <!-- Study / flashcards -->
+    <plurals name="study_cards_left">
+        <item quantity="one">%1$d card left to learn</item>
+        <item quantity="other">%1$d cards left to learn</item>
+    </plurals>
+    <string name="study_hint_rate">Swipe the card or tap a button to rate</string>
+    <string name="study_hint_tap_more">Tap to reveal more</string>
+    <string name="study_hint_tap_reveal">Tap the card or hidden section to reveal</string>
+    <string name="study_stub_tap_to_reveal">Tap to reveal</string>
+    <string name="study_speak_word">Listen to the pronunciation</string>
+    <string name="button_rating_again">Again</string>
+    <string name="button_rating_good">Good</string>
+    <string name="button_rating_easy">Easy</string>
+    <string name="study_card_progress_format">%1$d of %2$d today</string>
+    <string name="study_goal_reached_title">Daily goal reached!</string>
+    <plurals name="study_goal_reached_count">
+        <item quantity="one">%1$d card studied today</item>
+        <item quantity="other">%1$d cards studied today</item>
+    </plurals>
+    <string name="study_goal_reached_keep_going">Keep going for a bonus round 🚀</string>
+    <string name="study_completion_title">Well done!</string>
+    <plurals name="study_completion_reviewed_count">
+        <item quantity="one">You reviewed %1$d card</item>
+        <item quantity="other">You reviewed %1$d cards</item>
+    </plurals>
+    <plurals name="study_completion_awaiting_new_day">
+        <item quantity="one">%1$d word needs one more "Easy" on another day to count as learned</item>
+        <item quantity="other">%1$d words need one more "Easy" on another day to count as learned</item>
+    </plurals>
+    <string name="button_done">Done</string>
+    <string name="study_remaining_title">Almost there!</string>
+    <plurals name="study_remaining_message">
+        <item quantity="one">%1$d word still needs another pass. Keep going with the remaining words?</item>
+        <item quantity="other">%1$d words still need another pass. Keep going with the remaining words?</item>
+    </plurals>
+    <string name="study_remaining_continue">Keep learning</string>
+    <string name="study_stage_cards_done_title">Cards stage complete!</string>
+    <string name="study_stage_cards_done_message">Great job! Now type each word to finish learning it.</string>
+    <string name="study_stage_cards_done_continue">Start typing</string>
+    <string name="swipe_hint_again_format">←  %1$s</string>
+    <string name="swipe_hint_easy_format">%1$s  →</string>
+    <string name="swipe_hint_good_format">↑  %1$s</string>
+
+    <!-- Statistics -->
+    <string name="statistics_title">Statistics</string>
+    <string name="stats_words_learned_label">words learned</string>
+    <string name="stats_today_progress_title">Today's progress</string>
+    <plurals name="stats_cards_reviewed">
+        <item quantity="one">%1$d card reviewed</item>
+        <item quantity="other">%1$d cards reviewed</item>
+    </plurals>
+    <string name="stats_goal_format">Goal: %1$d</string>
+    <string name="stats_deck_mastery_title">Deck mastery</string>
+    <string name="stats_show_more">Show more</string>
+    <string name="stats_show_less">Show less</string>
+    <string name="period_week">Week</string>
+    <string name="period_month">Month</string>
+    <string name="period_3months">3 months</string>
+    <string name="period_year">Year</string>
+    <string name="stats_cards_reviewed_title">Cards reviewed</string>
+    <string name="stats_retention_format">%1$d% retention</string>
+    <string name="stats_month_year_format">%1$s %2$d</string>
+    <string name="stats_streak_freezes_format">❄️ %1$d freezes left</string>
+    <plurals name="stats_active_days">
+        <item quantity="one">%1$d active day</item>
+        <item quantity="other">%1$d active days</item>
+    </plurals>
+
+    <!-- Single-letter weekday abbreviations (chart axis / calendar header) -->
+    <string name="day_letter_monday">M</string>
+    <string name="day_letter_tuesday">T</string>
+    <string name="day_letter_wednesday">W</string>
+    <string name="day_letter_thursday">T</string>
+    <string name="day_letter_friday">F</string>
+    <string name="day_letter_saturday">S</string>
+    <string name="day_letter_sunday">S</string>
+
+    <!-- Single-letter month abbreviations (year chart axis) -->
+    <string name="month_letter_january">J</string>
+    <string name="month_letter_february">F</string>
+    <string name="month_letter_march">M</string>
+    <string name="month_letter_april">A</string>
+    <string name="month_letter_may">M</string>
+    <string name="month_letter_june">J</string>
+    <string name="month_letter_july">J</string>
+    <string name="month_letter_august">A</string>
+    <string name="month_letter_september">S</string>
+    <string name="month_letter_october">O</string>
+    <string name="month_letter_november">N</string>
+    <string name="month_letter_december">D</string>
+
+    <!-- Full month names (calendar header) -->
+    <string name="month_full_january">January</string>
+    <string name="month_full_february">February</string>
+    <string name="month_full_march">March</string>
+    <string name="month_full_april">April</string>
+    <string name="month_full_may">May</string>
+    <string name="month_full_june">June</string>
+    <string name="month_full_july">July</string>
+    <string name="month_full_august">August</string>
+    <string name="month_full_september">September</string>
+    <string name="month_full_october">October</string>
+    <string name="month_full_november">November</string>
+    <string name="month_full_december">December</string>
+
+    <!-- Sign-in methods -->
+    <string name="sign_in_method_email">Email</string>
+    <string name="sign_in_method_apple">Apple</string>
+    <string name="sign_in_method_google">Google</string>
+    <string name="sign_in_method_guest">Guest</string>
+
+    <!-- Card front display setting -->
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_signed_in_format">Signed in with %1$s</string>
+    <string name="profile_guest_prompt">Sign in to save your progress</string>
+    <string name="profile_my_level_label">My level</string>
+    <string name="profile_level_value_format">%1$s · %2$s</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_usage_guide">Usage guide</string>
+    <string name="menu_get_help">Get help</string>
+    <string name="menu_privacy">Privacy</string>
+    <string name="menu_about">About</string>
+    <string name="menu_export_data">Export data</string>
+    <string name="menu_sign_out">Sign out</string>
+    <string name="sign_out_dialog_title">Sign out?</string>
+    <string name="sign_out_dialog_message">You will need to sign in again to access your account.</string>
+
+    <!-- Delete account -->
+    <string name="menu_delete_account">Delete account</string>
+    <string name="delete_account_title">Delete account</string>
+    <string name="delete_account_warning_title">This can't be undone</string>
+    <string name="delete_account_warning_body">Deleting your account permanently removes:</string>
+    <string name="delete_account_bullet_account">Your Nomi account and sign-in details</string>
+    <string name="delete_account_bullet_content">All your decks, words and learning progress</string>
+    <string name="delete_account_bullet_stats">Your streak, statistics and reminders</string>
+    <string name="delete_account_reauth_password">Enter your password to confirm it's you.</string>
+    <string name="delete_account_reauth_provider">You will be asked to sign in again to confirm it's you.</string>
+    <string name="delete_account_guest_note">You are using Nomi as a guest. This deletes the guest account and everything stored on this device.</string>
+    <string name="delete_account_button">Delete my account</string>
+    <string name="delete_account_button_loading">Deleting…</string>
+    <string name="delete_account_dialog_title">Delete account?</string>
+    <string name="delete_account_dialog_message">Your account and all your learning data will be permanently deleted. This can't be undone.</string>
+    <string name="delete_account_error_password_required">Enter your password to continue.</string>
+    <string name="delete_account_error_wrong_password">That password isn't right. Try again.</string>
+    <string name="delete_account_error_wrong_account">That's a different account. Sign in with the account you want to delete.</string>
+
+    <!-- Settings -->
+    <string name="settings_section_general">GENERAL</string>
+    <string name="settings_language_label">Language</string>
+    <string name="settings_app_language_label">App language</string>
+    <string name="settings_learning_mode_label">Learning mode</string>
+    <string name="learning_mode_simple">Base</string>
+    <string name="learning_mode_hard">Pro</string>
+    <string name="learning_mode_simple_hint">Learn each word with flashcards in both directions</string>
+    <string name="learning_mode_hard_hint">Flashcards in both directions, then type each word</string>
+    <string name="settings_daily_target_label">Daily target</string>
+    <string name="settings_cards_per_day_label">Cards per day</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_section_notifications">NOTIFICATIONS</string>
+    <string name="settings_reminders_enabled_label">Reminders</string>
+    <string name="settings_auto_reminders_label">Automatic reminders</string>
+    <string name="settings_reminder_time_label">Reminder time</string>
+    <string name="settings_notifications_disabled_hint">Notifications are disabled in system settings</string>
+    <string name="settings_section_data">DATA</string>
+    <string name="settings_reset_progress_label">Reset all progress</string>
+    <string name="settings_reset_progress_hint">Statistics and streak are kept</string>
+    <string name="settings_reset_progress_dialog_title">Reset all progress?</string>
+    <string name="settings_reset_progress_dialog_message">Every word in every deck goes back to New and you start over. Your statistics and streak are kept.</string>
+    <string name="settings_reset_progress_done">Progress reset</string>
+
+    <!-- Reminder notifications -->
+    <string name="notification_reminder_title">Time to practice</string>
+    <string name="notification_reminder_body">You haven't reached today's goal yet — a few minutes is enough.</string>
+    <string name="notification_streak_risk_title">🔥 Your %1$d-day streak is at risk</string>
+    <string name="notification_streak_risk_body">Study a few cards today to keep it alive — 5 minutes is enough.</string>
+    <plurals name="notification_streak_risk_body_due">
+        <item quantity="one">%1$d card is waiting — 5 minutes and your streak is safe.</item>
+        <item quantity="other">%1$d cards are waiting — 5 minutes and your streak is safe.</item>
+    </plurals>
+    <plurals name="notification_due_cards_body">
+        <item quantity="one">%1$d card left to reach today's goal — it takes a minute.</item>
+        <item quantity="other">%1$d cards left to reach today's goal — about 5 minutes.</item>
+    </plurals>
+
+    <!-- User guide -->
+    <string name="userguide_title">Using the app</string>
+    <string name="userguide_subtitle">Four steps, a few minutes a day — that's the whole loop.</string>
+    <string name="userguide_step1_title">Create a deck</string>
+    <string name="userguide_step1_desc">Start empty, from a photo, a YouTube link, or let AI build one from a topic.</string>
+    <string name="userguide_step2_title">Add cards</string>
+    <string name="userguide_step2_desc">Each card has a word, translation, an optional description, picture and notes.</string>
+    <string name="userguide_step3_title">Study daily</string>
+    <string name="userguide_step3_desc">Tap a card to flip it, or swipe — up for Good, right for Easy, left for Again.</string>
+    <string name="userguide_step4_title">Rate honestly</string>
+    <string name="userguide_step4_desc">Your rating sets when the card returns. Harder words come back sooner.</string>
+    <string name="userguide_tip">A few minutes every day beats hours of cramming — the streak keeps you honest.</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacy</string>
+    <string name="privacy_subtitle">How Nomi handles your data — in plain language.</string>
+    <string name="privacy_section1_title">What we collect</string>
+    <string name="privacy_section1_desc">Your account email, the decks and cards you create, and your study progress. We also record anonymous usage statistics — which screens and features you open — to see what to improve. Nothing else: no browsing history, no contacts, and never the content of your cards.</string>
+    <string name="privacy_section2_title">How we use it</string>
+    <string name="privacy_section2_desc">Only to sync your cards across devices, schedule your reviews, and understand which features are worth building on. We never sell your data or share it for advertising.</string>
+    <string name="privacy_section3_title">AI-generated content</string>
+    <string name="privacy_section3_desc">When you generate a deck with AI, the topic you enter is sent to our AI provider to build cards. It is not linked to your identity.</string>
+    <string name="privacy_section4_title">Your control</string>
+    <string name="privacy_section4_desc">Sign out to keep everything on this device, or open Profile → Delete account to remove your account and erase every deck, word and statistic stored here. Deletion is immediate and cannot be undone.</string>
+    <string name="privacy_section5_title">Contact</string>
+    <string name="privacy_section5_desc">Questions about your privacy? Reach us at it.is.volo@gmail.com.</string>
+    <string name="privacy_footer">We keep data collection to the minimum needed to help you learn.</string>
+    <string name="study_stage_cards">Cards</string>
+    <string name="study_stage_typing">Typing</string>
+    <string name="study_practice_extra">Extra practice</string>
+    <string name="study_practice_quiz">Quiz</string>
+    <string name="study_practice_cards">Cards</string>
+    <string name="study_practice_typing">Typing</string>
+    <string name="study_learning_path">Learning path</string>
+    <string name="study_overall_progress">Overall progress</string>
+    <string name="study_stage_progress_format">%1$d/%2$d</string>
+    <string name="study_practice_button">Practice</string>
+    <string name="study_practice_subtitle">Doesn't affect learning progress</string>
+    <plurals name="study_practice_answered">
+        <item quantity="one">%1$d answer</item>
+        <item quantity="other">%1$d answers</item>
+    </plurals>
+    <string name="study_practice_quiz_hint">Pick the right answer out of four</string>
+    <string name="study_practice_cards_hint">Flip through the cards at your own pace</string>
+    <string name="study_practice_typing_hint">Write the word from its translation</string>
+    <string name="quiz_choose_translation">Choose the translation</string>
+    <string name="quiz_choose_word">Choose the word</string>
+    <string name="typing_type_translation">Type the translation</string>
+    <string name="typing_type_word">Type the word</string>
+    <string name="typing_placeholder">Your answer</string>
+    <string name="button_check">Check</string>
+    <string name="button_skip">Skip</string>
+    <string name="quiz_correct_label">Correct!</string>
+    <string name="quiz_wrong_format">Correct answer: %1$s</string>
+    <string name="widget_due_today">due today</string>
+    <!-- About dialog -->
+    <string name="about_version_label">Version</string>
+    <string name="about_copy_hint">Tap or long-press a value to copy it</string>
+    <string name="about_copied">Copied</string>
+    <string name="about_copyright">© 2026 Zakharov Volodymyr</string>
+
+</resources>

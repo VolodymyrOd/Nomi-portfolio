@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ArgumentListWrapping:NotificationPermission.android.kt:( context, Manifest.permission.POST_NOTIFICATIONS )</ID>
+    <ID>ArgumentListWrapping:PhotoLauncher.ios.kt:(UIImagePickerControllerSourceType.UIImagePickerControllerSourceTypeCamera)</ID>
+    <ID>ArgumentListWrapping:ReminderScheduler.android.kt:ReminderScheduler$( settings.remindersEnabled, settings.autoRemindersEnabled, settings.reminderTimeMinutes )</ID>
+    <ID>ArgumentListWrapping:ReminderScheduler.android.kt:ReminderScheduler$( uniqueWorkName(slot.id), ExistingWorkPolicy.REPLACE, request )</ID>
+    <ID>ArgumentListWrapping:ReminderScheduler.ios.kt:ReminderScheduler$( components, repeats = false )</ID>
+    <ID>ArgumentListWrapping:ReminderScheduler.ios.kt:ReminderScheduler$( reviewsToday = 0, dueCount = dueCount, dailyTarget = settings.dailyTarget )</ID>
+    <ID>ArgumentListWrapping:ReminderScheduler.ios.kt:ReminderScheduler$( reviewsToday = 1, cardsToStudy = cardsToStudy, streakDays = 0 )</ID>
+    <ID>ArgumentListWrapping:ReminderScheduler.ios.kt:ReminderScheduler$( settings.remindersEnabled, settings.autoRemindersEnabled, settings.reminderTimeMinutes )</ID>
+    <ID>ArgumentListWrapping:ReminderWorker.kt:ReminderWorker$( context, slot.id, it, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE )</ID>
+    <ID>ArgumentListWrapping:ReminderWorker.kt:ReminderWorker$( settings.remindersEnabled, settings.autoRemindersEnabled, settings.reminderTimeMinutes )</ID>
+    <ID>BlankLineBetweenWhenConditions:ReminderMessages.kt:ReminderMessages$when (kind) { ReminderMessageKind.StreakAtRisk -&gt; ReminderContent( kind = kind, title = getString(Res.string.notification_streak_risk_title, streakDays), body = if (cardsToStudy &gt; 0) { getPluralString( Res.plurals.notification_streak_risk_body_due, cardsToStudy.toInt(), cardsToStudy.toInt() ) } else { getString(Res.string.notification_streak_risk_body) } ) ReminderMessageKind.DueCards -&gt; ReminderContent( kind = kind, title = getString(Res.string.notification_reminder_title), body = getPluralString( Res.plurals.notification_due_cards_body, cardsToStudy.toInt(), cardsToStudy.toInt() ) ) ReminderMessageKind.Generic -&gt; ReminderContent( kind = kind, title = getString(Res.string.notification_reminder_title), body = getString(Res.string.notification_reminder_body) ) }</ID>
+    <ID>Filename:NotificationPermission.kt:com.nomi.app.core.notifications.NotificationPermission.kt</ID>
+    <ID>ImportOrdering:PlayAppReviewLauncher.kt:import com.nomi.app.core.domain.review.AppReviewLauncher import android.app.Activity import com.google.android.play.core.ktx.launchReview import com.google.android.play.core.ktx.requestReview import com.google.android.play.core.review.ReviewManagerFactory import com.nomi.app.core.common.KmpLogger</ID>
+    <ID>LoopWithTooManyJumpStatements:PdfTextExtractor.ios.kt:for</ID>
+    <ID>MagicNumber:PdfTextExtractor.ios.kt:0.9</ID>
+    <ID>MagicNumber:PdfTextExtractor.ios.kt:3</ID>
+    <ID>MagicNumber:PdfTextExtractor.ios.kt:4</ID>
+    <ID>MagicNumber:PdfTextExtractor.ios.kt:5</ID>
+    <ID>MagicNumber:PhotoLauncher.android.kt:95</ID>
+    <ID>MagicNumber:PhotoLauncher.ios.kt:0.9</ID>
+    <ID>MatchingDeclarationName:NotificationPermission.kt:NotificationPermissionRequester</ID>
+    <ID>MaxLineLength:PhotoLauncher.ios.kt:if</ID>
+    <ID>MaximumLineLength:PhotoLauncher.ios.kt:{</ID>
+    <ID>MultiLineIfElse:ReminderWorker.kt:ReminderWorker$NotificationChannels.CHANNEL_REMINDERS</ID>
+    <ID>MultiLineIfElse:ReminderWorker.kt:ReminderWorker$NotificationChannels.CHANNEL_REMINDERS_SILENT</ID>
+    <ID>SpacingBetweenDeclarationsWithAnnotations:PhotoLauncher.ios.kt:&lt;no name provided&gt;$@Suppress("CAST_NEVER_SUCCEEDS") val imageReadingClass = UIImage as NSItemProviderReadingProtocol</ID>
+  </CurrentIssues>
+</SmellBaseline>

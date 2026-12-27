@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ArgumentListWrapping:ReminderPlannerTest.kt:ReminderPlannerTest$( remindersEnabled = false, autoEnabled = false, customMinutesOfDay = 17 * 60 )</ID>
+    <ID>ArgumentListWrapping:ReminderPlannerTest.kt:ReminderPlannerTest$( remindersEnabled = false, autoEnabled = true, customMinutesOfDay = 17 * 60 )</ID>
+    <ID>ArgumentListWrapping:ReminderPlannerTest.kt:ReminderPlannerTest$( remindersEnabled = true, autoEnabled = false, customMinutesOfDay = 0 )</ID>
+    <ID>ArgumentListWrapping:ReminderPlannerTest.kt:ReminderPlannerTest$( remindersEnabled = true, autoEnabled = false, customMinutesOfDay = 17 * 60 )</ID>
+    <ID>ArgumentListWrapping:ReminderPlannerTest.kt:ReminderPlannerTest$( remindersEnabled = true, autoEnabled = false, customMinutesOfDay = 2 * 60 + 30 )</ID>
+    <ID>ArgumentListWrapping:ReminderPlannerTest.kt:ReminderPlannerTest$( remindersEnabled = true, autoEnabled = false, customMinutesOfDay = 23 * 60 + 30 )</ID>
+    <ID>ArgumentListWrapping:ReminderPlannerTest.kt:ReminderPlannerTest$( remindersEnabled = true, autoEnabled = false, customMinutesOfDay = 6 * 60 + 59 )</ID>
+    <ID>ArgumentListWrapping:ReminderPlannerTest.kt:ReminderPlannerTest$( remindersEnabled = true, autoEnabled = false, customMinutesOfDay = 7 * 60 )</ID>
+    <ID>ArgumentListWrapping:ReminderPlannerTest.kt:ReminderPlannerTest$( remindersEnabled = true, autoEnabled = false, customMinutesOfDay = 9 * 60 + 45 )</ID>
+    <ID>ArgumentListWrapping:ReminderPlannerTest.kt:ReminderPlannerTest$( remindersEnabled = true, autoEnabled = true, customMinutesOfDay = 17 * 60 )</ID>
+    <ID>ArgumentListWrapping:SrsScheduler.kt:SrsScheduler$( mode, easyWord, easyTranslation, typingPassed, easyDayCount )</ID>
+    <ID>ArgumentListWrapping:SrsSchedulerTest.kt:SrsSchedulerTest$( bothEased, CardRating.Good, stage = StudyStage.Typing, mode = LearningMode.Hard, day = today + 1 )</ID>
+    <ID>ArgumentListWrapping:SrsSchedulerTest.kt:SrsSchedulerTest$( wordEased, CardRating.Easy, front = ResolvedCardFront.Translation, day = today + 1 )</ID>
+    <ID>ArgumentListWrapping:StageQueueBuilderTest.kt:StageQueueBuilderTest$( "a", easyWord = true, easyTranslation = true, easyDays = 1, lastEasyDay = today - 1 )</ID>
+    <ID>ArgumentListWrapping:StageQueueBuilderTest.kt:StageQueueBuilderTest$( "a", easyWord = true, easyTranslation = true, easyDays = 2, lastEasyDay = today - 5 )</ID>
+    <ID>ArgumentListWrapping:StageQueueBuilderTest.kt:StageQueueBuilderTest$( "awaiting", easyWord = true, easyTranslation = true, easyDays = 1, lastEasyDay = today - 1 )</ID>
+    <ID>ArgumentListWrapping:StageQueueBuilderTest.kt:StageQueueBuilderTest$( cards, emptyMap(), today, priorityDeckIds = setOf("hard") )</ID>
+    <ID>ArgumentListWrapping:StageQueueBuilderTest.kt:StageQueueBuilderTest$( cards, emptyMap(), today, setOf(struggledKey), setOf("hard") )</ID>
+    <ID>ArgumentListWrapping:StreakFreezeTest.kt:StreakFreezeTest$( 7, lastEarnedStreak = 0, freezesAvailable = StreakFreezePolicy.MAX_FREEZES )</ID>
+    <ID>ArgumentListWrapping:StreakFreezeTest.kt:StreakFreezeTest$( emptyList(), now, zone, setOf(day(-1), day(-2)) )</ID>
+    <ID>BlankLineBetweenWhenConditions:StudySession.kt:StudySession$when (rating) { // "Again" re-queues the current item at the end for another pass. CardRating.Again -&gt; copy( items = items.toMutableList().also { it.add(it.removeAt(currentIndex)) }, cardsStudied = cardsStudied + 1 ) CardRating.Good, CardRating.Easy -&gt; copy( currentIndex = currentIndex + 1, cardsStudied = cardsStudied + 1 ) }</ID>
+    <ID>CyclomaticComplexMethod:SrsScheduler.kt:SrsScheduler$fun schedule: CardSrsState</ID>
+    <ID>Kdoc:ExampleSentence.kt:/** * Pure helpers for rendering a card's example sentence during study. * * The example sentence contains the target word, so how it renders depends on which * side of the card is hidden: with the word visible the occurrence is highlighted, * with the word hidden it is cloze-masked so the sentence works as a recall cue * without giving the answer away. */</ID>
+    <ID>LongMethod:SrsScheduler.kt:SrsScheduler$fun schedule: CardSrsState</ID>
+    <ID>MagicNumber:StatisticsCalculator.kt:StatisticsCalculator$100</ID>
+    <ID>MultiLineIfElse:StageQueueBuilderTest.kt:StageQueueBuilderTest$0</ID>
+    <ID>MultiLineIfElse:StageQueueBuilderTest.kt:StageQueueBuilderTest$1</ID>
+    <ID>MultiLineIfElse:StudySession.kt:StudySession$this</ID>
+    <ID>MultiLineIfElse:StudySession.kt:StudySession$when (rating) { // "Again" re-queues the current item at the end for another pass. CardRating.Again -&gt; copy( items = items.toMutableList().also { it.add(it.removeAt(currentIndex)) }, cardsStudied = cardsStudied + 1 ) CardRating.Good, CardRating.Easy -&gt; copy( currentIndex = currentIndex + 1, cardsStudied = cardsStudied + 1 ) }</ID>
+    <ID>NoMultipleSpaces:StatisticsCalculatorTest.kt:StatisticsCalculatorTest$ </ID>
+    <ID>ReturnCount:ReviewPromptPolicy.kt:ReviewPromptPolicy$fun shouldAsk: Boolean</ID>
+    <ID>TooManyFunctions:DeckRepository.kt:DeckRepository</ID>
+    <ID>TooManyFunctions:SrsRepository.kt:SrsRepository</ID>
+  </CurrentIssues>
+</SmellBaseline>

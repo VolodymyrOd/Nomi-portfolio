@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ArgumentListWrapping:StatisticsScreen.kt:( DayOfWeek.MONDAY, DayOfWeek.TUESDAY, DayOfWeek.WEDNESDAY, DayOfWeek.THURSDAY, DayOfWeek.FRIDAY, DayOfWeek.SATURDAY, DayOfWeek.SUNDAY )</ID>
+    <ID>ArgumentListWrapping:StatisticsScreen.kt:(Res.plurals.stats_cards_reviewed, uiState.reviewsToday, uiState.reviewsToday)</ID>
+    <ID>MagicNumber:StatisticsScreen.kt:10</ID>
+    <ID>MagicNumber:StatisticsScreen.kt:100</ID>
+    <ID>MagicNumber:StatisticsScreen.kt:12</ID>
+    <ID>MagicNumber:StatisticsScreen.kt:13</ID>
+    <ID>MagicNumber:StatisticsScreen.kt:25</ID>
+    <ID>MagicNumber:StatisticsScreen.kt:28</ID>
+    <ID>MagicNumber:StatisticsScreen.kt:3</ID>
+    <ID>MagicNumber:StatisticsScreen.kt:7</ID>
+    <ID>MagicNumber:StatisticsScreen.kt:91</ID>
+    <ID>MaxLineLength:StatisticsScreen.kt:text = pluralStringResource(Res.plurals.stats_cards_reviewed, uiState.reviewsToday, uiState.reviewsToday)</ID>
+    <ID>MaximumLineLength:StatisticsScreen.kt:,</ID>
+    <ID>MultiLineIfElse:StatisticsScreen.kt:0f</ID>
+    <ID>NoWildcardImports:StatisticsScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>WildcardImport:StatisticsScreen.kt:import androidx.compose.foundation.layout.*</ID>
+    <ID>Wrapping:StatisticsScreen.kt:-&gt;</ID>
+  </CurrentIssues>
+</SmellBaseline>

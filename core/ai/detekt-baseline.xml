@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ArgumentListWrapping:DeckGeneratorExt.kt:( name, learningLanguage, nativeLanguage, level, wordCount, onResult = { cont.resume(it) }, onError = { cont.resumeWithException(it) } )</ID>
+    <ID>ArgumentListWrapping:DeckGeneratorExt.kt:( text, name, learningLanguage, nativeLanguage, level, onResult = { cont.resume(it) }, onError = { cont.resumeWithException(it) } )</ID>
+    <ID>TooGenericExceptionCaught:GeminiDeckGenerator.kt:GeminiDeckGenerator$e: Exception</ID>
+  </CurrentIssues>
+</SmellBaseline>

@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ArgumentListWrapping:LanguageTranscription.kt:(Language.English, Language.French, Language.Irish, Language.Danish)</ID>
+    <ID>EnumWrapping:User.kt:AppTheme</ID>
+    <ID>Filename:CardFront.kt:com.nomi.app.core.model.CardFront.kt</ID>
+    <ID>MatchingDeclarationName:CardFront.kt:ResolvedCardFront</ID>
+    <ID>MaxLineLength:LanguageTranscription.kt:private</ID>
+    <ID>MaximumLineLength:LanguageTranscription.kt:)</ID>
+    <ID>PropertyWrapping:LanguageTranscription.kt:/** * Languages whose phonetic transcription is shown under the word in the study modes. * * Deliberately a short allow-list rather than "whatever the generator produced". A * transcription only earns its place on the card when the spelling doesn't already tell * the learner how to say the word: * - "en": historic spelling, no reliable letter-to-sound rules at all. * - "fr": heavy silent-letter and liaison rules. * - "ga": Irish orthography marks consonant quality with letters that aren't pronounced. * - "da": stød and extensive vowel reduction make the written form a poor guide. * * The rest of [Language.all] is close enough to phonemic that the transcription only * repeats the word in different symbols, so the speaker moves up beside the word instead * (see StudyWordBlock). */ private val TRANSCRIBED_LIST: List&lt;Language&gt; = listOf(Language.English, Language.French, Language.Irish, Language.Danish)</ID>
+    <ID>ValueParameterComment:User.kt:UserStats$// 7 days of review counts</ID>
+  </CurrentIssues>
+</SmellBaseline>

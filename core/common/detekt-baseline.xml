@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>FinalNewline:MailUtils.kt:com.nomi.app.core.common.MailUtils.kt</ID>
+    <ID>MagicNumber:MailUtils.kt:0xFF</ID>
+    <ID>MagicNumber:MailUtils.kt:128</ID>
+    <ID>MagicNumber:MailUtils.kt:16</ID>
+    <ID>MagicNumber:TimeUtils.ios.kt:1000</ID>
+    <ID>MixedConditionOperators:MailUtils.kt:char.isLetterOrDigit() &amp;&amp; char.code &lt; 128</ID>
+    <ID>NewLineAtEndOfFile:MailUtils.kt:com.nomi.app.core.common.MailUtils.kt</ID>
+    <ID>NoConsecutiveBlankLines:MailUtils.kt: </ID>
+  </CurrentIssues>
+</SmellBaseline>

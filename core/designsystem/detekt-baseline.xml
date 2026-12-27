@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>Filename:Color.kt:com.nomi.app.core.designsystem.theme.Color.kt</ID>
+    <ID>MatchingDeclarationName:ChevronIcon.kt:ChevronDirection</ID>
+    <ID>MatchingDeclarationName:Color.kt:NomiColors</ID>
+    <ID>MultiLineIfElse:NomiButton.kt:Modifier</ID>
+    <ID>MultiLineIfElse:NomiCard.kt:Modifier</ID>
+    <ID>NoMultipleSpaces:PencilIcon.kt: </ID>
+    <ID>NoUnusedImports:NomiButton.kt:com.nomi.app.core.designsystem.components.NomiButton.kt</ID>
+    <ID>NoUnusedImports:NomiTopBar.kt:com.nomi.app.core.designsystem.components.NomiTopBar.kt</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:InputLimits.kt:InputLimits$// description, example sentence</ID>
+    <ID>SpacingBetweenDeclarationsWithComments:InputLimits.kt:InputLimits$// long text</ID>
+    <ID>StatementWrapping:NomiButton.kt:;</ID>
+    <ID>StatementWrapping:NomiButton.kt:scaleX = scale; scaleY = scale</ID>
+    <ID>StatementWrapping:NomiCard.kt:;</ID>
+    <ID>StatementWrapping:NomiCard.kt:scaleX = scale; scaleY = scale</ID>
+    <ID>StatementWrapping:NomiTopBar.kt:;</ID>
+    <ID>StatementWrapping:NomiTopBar.kt:scaleX = scale; scaleY = scale</ID>
+  </CurrentIssues>
+</SmellBaseline>

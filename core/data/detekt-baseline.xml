@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>CyclomaticComplexMethod:DemoSeeder.kt:DemoSeeder$@OptIn(ExperimentalUuidApi::class) private suspend fun seedInternal</ID>
+    <ID>FunctionExpressionBody:AppSettings.android.kt:AppSettings${ return prefs.getBoolean(key, defaultValue) }</ID>
+    <ID>FunctionExpressionBody:AppSettings.android.kt:AppSettings${ return prefs.getInt(key, defaultValue) }</ID>
+    <ID>FunctionExpressionBody:AppSettings.android.kt:AppSettings${ return prefs.getLong(key, defaultValue) }</ID>
+    <ID>FunctionExpressionBody:AppSettings.android.kt:AppSettings${ return prefs.getString(key, defaultValue) ?: defaultValue }</ID>
+    <ID>FunctionExpressionBody:AppSettings.ios.kt:AppSettings${ return if (userDefaults.objectForKey(key) != null) { userDefaults.boolForKey(key) } else { defaultValue } }</ID>
+    <ID>FunctionExpressionBody:AppSettings.ios.kt:AppSettings${ return if (userDefaults.objectForKey(key) != null) { userDefaults.integerForKey(key) } else { defaultValue } }</ID>
+    <ID>FunctionExpressionBody:AppSettings.ios.kt:AppSettings${ return if (userDefaults.objectForKey(key) != null) { userDefaults.integerForKey(key).toInt() } else { defaultValue } }</ID>
+    <ID>FunctionExpressionBody:AppSettings.ios.kt:AppSettings${ return userDefaults.stringForKey(key) ?: defaultValue }</ID>
+    <ID>LongMethod:DemoSeeder.kt:DemoSeeder$@OptIn(ExperimentalUuidApi::class) private suspend fun seedInternal</ID>
+    <ID>LongMethod:DemoSeeder.kt:DemoSeeder$private fun seedDecks: List&lt;SeedDeck&gt;</ID>
+    <ID>MagicNumber:DemoSeeder.kt:DemoSeeder$0.6</ID>
+    <ID>MagicNumber:DemoSeeder.kt:DemoSeeder$13</ID>
+    <ID>MagicNumber:DemoSeeder.kt:DemoSeeder$14.0</ID>
+    <ID>MagicNumber:DemoSeeder.kt:DemoSeeder$20</ID>
+    <ID>MagicNumber:DemoSeeder.kt:DemoSeeder$3</ID>
+    <ID>MagicNumber:DemoSeeder.kt:DemoSeeder$4</ID>
+    <ID>MagicNumber:DemoSeeder.kt:DemoSeeder$4.0</ID>
+    <ID>MagicNumber:DemoSeeder.kt:DemoSeeder$40</ID>
+    <ID>MagicNumber:DemoSeeder.kt:DemoSeeder$40.0</ID>
+    <ID>MagicNumber:DemoSeeder.kt:DemoSeeder$6</ID>
+    <ID>MagicNumber:DemoSeeder.kt:DemoSeeder$7</ID>
+    <ID>MultiLineIfElse:DemoSeeder.kt:DemoSeeder$"Learning"</ID>
+    <ID>MultiLineIfElse:DemoSeeder.kt:DemoSeeder$"New"</ID>
+    <ID>NoUnusedImports:RoomSrsRepository.kt:com.nomi.app.core.data.repository.RoomSrsRepository.kt</ID>
+    <ID>TooGenericExceptionCaught:DemoSeeder.kt:DemoSeeder$e: Exception</ID>
+    <ID>TooManyFunctions:RoomDeckRepository.kt:RoomDeckRepository : DeckRepository</ID>
+    <ID>TooManyFunctions:RoomSrsRepository.kt:RoomSrsRepository : SrsRepository</ID>
+  </CurrentIssues>
+</SmellBaseline>
